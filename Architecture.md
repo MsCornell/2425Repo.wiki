@@ -2,6 +2,37 @@
 
 This outlines the components in a simple Tic Tac Toe game. It uses Mermaid syntax for class diagrams, which can be edited [here](https://mermaid.live/edit).
 
+## Overview
+
+```mermaid
+flowchart TD
+    subgraph Backend
+        Database[(Database)]
+        API[[API]]
+    end
+
+    subgraph Machine Learning
+        MLService((ML Service))
+    end
+
+    subgraph Frontend
+        Client[Client Application]
+    end
+
+    subgraph Back Office
+        ReportingClient[Reporting Client]
+    end
+
+    Client <-->|Data| API
+    API <--> Database
+    MLService <-->|Play| Client
+    MLService <--> Database
+    API -->|Query| ReportingClient
+
+```
+
+## Code structure
+
 ```mermaid
 classDiagram
     GameBoard <|-- TicTacToeGame
@@ -39,7 +70,7 @@ classDiagram
     }
 ```
 
-# Authentication Flow
+## Authentication Flow
 
 This shows the basic authentication flow when a user attempts to log in. 
 
