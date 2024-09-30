@@ -1,0 +1,63 @@
+# Architecture
+
+This outlines the components in a simple Tic Tac Toe game. It uses Mermaid syntax for class diagrams, which can be edited [here](https://mermaid.live/edit).
+
+```mermaid
+classDiagram
+    GameBoard <|-- TicTacToeGame
+    Player <|-- HumanPlayer
+    Player <|-- AIPlayer
+
+    class GameBoard {
+      +String[][] board
+      +bool checkWin()
+      +bool isFull()
+      +void resetBoard()
+      +void displayBoard()
+    }
+
+    class TicTacToeGame {
+      +Player player1
+      +Player player2
+      +GameBoard gameBoard
+      +void startGame()
+      +void switchTurns()
+      +bool isGameOver()
+    }
+
+    class Player {
+      +String symbol
+      +makeMove()
+    }
+
+    class HumanPlayer {
+      +makeMove()
+    }
+
+    class AIPlayer {
+      +makeMove()
+    }
+```
+
+# Authentication Flow
+
+This shows the basic authentication flow when a user attempts to log in. 
+
+```mermaid
+sequenceDiagram
+    User->>+AuthSystem: Attempt Login
+    AuthSystem->>+AuthSystem: Check if User is Remembered
+    alt User is Remembered
+        AuthSystem-->>-User: Bypass Login (Auto-login)
+    else User is Not Remembered
+        AuthSystem-->>User: Request Username and Password
+        User->>+AuthSystem: Submit Credentials
+        AuthSystem->>+Database: Validate Credentials
+        Database-->>-AuthSystem: Valid/Invalid Response
+        alt Credentials are Valid
+            AuthSystem-->>-User: Grant Access
+        else Credentials are Invalid
+            AuthSystem-->>-User: Deny Access (Show Error)
+        end
+    end
+```
