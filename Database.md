@@ -1,45 +1,55 @@
+In this application we use SQL Server. 
+
 ## Data Model
 
-This data model is only a sample. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit#pako:eNp1kU1uwyAQha-CWMcX8K5KvIjUJFV-NpU3Uxg7SAacYahk2b57SZ02Sa3OBt7joW8Yeqm8RplLpJWBmsCWTqRang7H3abYi2HIMt-L3X6VRC7aBhSGP5l-0tcKTMbVwoHFmali4G20H0izo4CK_c0ep2UiXvFDL17X2yJbH4tNakF5x2BceIw9dGAcC08a6R-UxsZ8InUvWhOG8MS8Y-ZPasnrqHiZxvUMu0RwbLi7u1XjgdMFo_AN6eQM_1LkQlokC0anmX9DSslnTNOSedpqrCA2XMrSjSkKkf2hc0rmTBEXknyszz8ithoYb78m8wqakNwW3Lv3dgqNXzlFla0). 
+This data model is a sample representing the structure of the Tic Tac Toe game. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit).
 
 ```mermaid
 erDiagram
-    CUSTOMER ||--o{ ORDER : places
-    CUSTOMER {
-        string name
-        string custNumber
-        string sector
+    Player ||--o{ Game : plays
+    Player {
+        string PlayerId
+        string PlayerName
+        int TotalWins
+        int TotalLosses
     }
-    ORDER ||--|{ LINE-ITEM : contains
-    ORDER {
-        int orderNumber
-        string deliveryAddress
+    Game ||--|{ Move : contains
+    Game {
+        int GameId
+        string Status
+        datetime StartTime
+        datetime EndTime
     }
-    LINE-ITEM {
-        string productCode
-        int quantity
-        float pricePerUnit
+    Move {
+        int MoveId
+        string PlayerId
+        int Position
+        datetime MoveTime
     }
 ```
 
 ## Entity description
 
-### CUSTOMER
+### Player
 |Column|Description|
 |-|-|
-|Customer.name|The name of the customer|
-|Customer.custNumber|Unique identifier for the customer|
-|Customer.sector|The business sector of the customer|
+|Player.PlayerId|Unique identifier for the player|
+|Player.PlayerName|The name of the player|
+|Player.TotalWins|The number of games the player has won|
+|Player.TotalLosses|The number of games the player has lost|
 
-### ORDER
+### Game
 |Column|Description|
 |-|-|
-|Order.orderNumber|Unique identifier for each order|
-|Order.deliveryAddress|The delivery address for the order|
+|Game.GameId|Unique identifier for each game|
+|Game.Status|The current status of the game (e.g., "InProgress", "Completed")|
+|Game.StartTime|Timestamp when the game started|
+|Game.EndTime|Timestamp when the game ended|
 
-### LINE-ITEM
+### Move
 |Column|Description|
 |-|-|
-|Line-Item.productCode|Code representing the product|
-|Line-Item.quantity|The number of items ordered|
-|Line-Item.pricePerUnit|Price per unit of the product|
+|Move.MoveId|Unique identifier for each move|
+|Move.PlayerId|The player who made the move|
+|Move.Position|The position on the Tic Tac Toe board (1-9) where the move was made|
+|Move.MoveTime|Timestamp when the move was made|
