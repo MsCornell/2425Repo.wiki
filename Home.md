@@ -9,14 +9,14 @@ Welcome.
 
 # Teammates
 
-|Name|Email|Role
-|-|-|-
-|Yuanze Bao|yb326@cornell.edu|
-|Zixuan Wang|zw655@cornell.edu|
-|Lutian Wang|lw796@cornell.edu|
-|Sasha Rabeno|ar2525@cornell.edu|
-|Guanlin Chen|gc579@cornell.edu|
-|Mingyi Shao|ms3737@cornell.edu|
+|Name|Email|Init Role|Product Owner|Lead
+|-|-|-|-|-
+|Sasha Rabeno|ar2525@cornell.edu|Project Manager||
+|Iris/Zixuan Wang|zw655@cornell.edu|Data Eng||Yes
+|Lutian Wang|lw796@cornell.edu|Data Eng [App Eng]||
+|Yuanze Bao|yb326@cornell.edu|App Eng||
+|Richard/Guanlin Chen|gc579@cornell.edu|App Eng|Yes|
+|Mingyi Shao|ms3737@cornell.edu|App Eng||
 
 
 # Normal Team Roles
