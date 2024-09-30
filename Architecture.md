@@ -1,6 +1,6 @@
 # Architecture
 
-This outlines the components in a simple Tic Tac Toe game. It uses Mermaid syntax for class diagrams, which can be edited [here](https://mermaid.live/edit).
+This outlines the components in a simple Tic Tac Toe game. It uses Mermaid for class diagrams, which can be edited [here](https://mermaid.live/edit).
 
 ## Overview
 
@@ -32,6 +32,8 @@ flowchart TD
 ```
 
 ## Code structure
+
+This diagram explains the basic layout of the code from a Class View point of view. 
 
 ```mermaid
 classDiagram
