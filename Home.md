@@ -18,12 +18,12 @@ Welcome.
 |Mingyi Shao|ms3737@cornell.edu|
 
 
-# Team Roles
+# Normal Team Roles
 
 |Role|Key Tasks
 |-|-
 |Product Owner| - Create User Stories <br> - Create Game Screens <br> - Create Game Play
 |Project Manager| - Create Project <br> - Create Areas <br> - Create Milestones <br> - Schedule & Lead Standup
-|Lead Engineer| - Create an Arch design <br> - Describe Techs used <br> - Decompose Tasks <br> - Assign Developers
+|Lead Engineer| - Create an Arch design <br> - Describe Technologies <br> - Decompose Tasks <br> - Break Engineering Ties
 |App Engineer(s)| - Accept Tasks <br> - Create Docs <br> - Create Tests <br> - Complete Tasks
 |Data Engineer(s)| - Create database <br> - Create diagram <br> - Create Data API <br> - Create procs
