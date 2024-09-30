@@ -1,6 +1,6 @@
 This page covers the testing process for major components of the Tic Tac Toe game, including authentication, gameplay, and recording. The focus is to ensure that these features meet user expectations and are reflected positively in user sentiment.
 
-## User Journey and Sentiment Testing
+## User Journey & Sentiment
 
 The following user journey diagram outlines a typical session where users interact with the major parts of the game. Testing includes gathering feedback on the authentication process, ease of gameplay, and whether game results are properly recorded. User sentiment is captured to understand their overall satisfaction and experience with each step.
 
