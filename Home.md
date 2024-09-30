@@ -1,3 +1,14 @@
-Welcome to the 2425Repo wiki!
+# Microsoft Leaderboard Project: Cornell 24-25
 
-![image](https://github.com/user-attachments/assets/8ac69db6-fc9b-4457-ab2e-16628db61327)
+Welcome.
+
+# Teammates
+
+| Name           | Email              |
+|----------------|--------------------|
+| Yuanze Bao     | yb326@cornell.edu  |
+| Zixuan Wang    | zw655@cornell.edu  |
+| Lutian Wang    | lw796@cornell.edu  |
+| Sasha Rabeno   | ar2525@cornell.edu |
+| Guanlin Chen   | gc579@cornell.edu  |
+| Mingyi Shao    | ms3737@cornell.edu |
