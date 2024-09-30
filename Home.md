@@ -2,6 +2,10 @@
 
 Welcome.
 
+# Important links
+
+1. [Teams 2425 Channel](https://teams.microsoft.com/l/channel/19%3AP7RZ8SF2mx8AItNAawSfYLud7IjAGWxbKL3SXEY2-CI1%40thread.tacv2/Cornell%20Teamwork?groupId=1e93f3d4-cfcf-4d18-94a6-5f6fe0c2d02b) for meetings and chats. 
+
 # Teammates
 
 | Name           | Email              |
@@ -15,10 +19,10 @@ Welcome.
 
 # Team Roles
 
-| **Role**            | **Key Tasks**                                                                                  |
-|---------------------|------------------------------------------------------------------------------------------------|
-| **Product Owner**    | - Create User Stories <br> - Create Game Screens <br> - Create Game Play                       |
-| **Project Manager**  | - Create Project <br> - Create Areas <br> - Create Milestones <br> - Schedule & Lead Standup   |
-| **Lead Engineer**    | - Create an Arch design <br> - Describe Techs used <br> - Decompose Tasks <br> - Assign Developers |
-| **App Engineer(s)**  | - Accept Tasks <br> - Create Docs <br> - Create Tests <br> - Complete Tasks                   |
-| **Data Engineer(s)** | - Create database <br> - Create diagram <br> - Create Data API <br> - Create procs             |
+|Role|Key Tasks
+|-|-
+|Product Owner| - Create User Stories <br> - Create Game Screens <br> - Create Game Play
+|Project Manager| - Create Project <br> - Create Areas <br> - Create Milestones <br> - Schedule & Lead Standup
+|Lead Engineer| - Create an Arch design <br> - Describe Techs used <br> - Decompose Tasks <br> - Assign Developers
+|App Engineer(s)| - Accept Tasks <br> - Create Docs <br> - Create Tests <br> - Complete Tasks
+|Data Engineer(s)| - Create database <br> - Create diagram <br> - Create Data API <br> - Create procs
