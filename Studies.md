@@ -20,7 +20,7 @@ journey
       Review past games: 3: User
 ```
 
-## Learnings
+### Learnings
 
 Through our user testing and sentiment analysis, we identified several key learnings about how players interact with the Tic Tac Toe game and where improvements can be made.
 
