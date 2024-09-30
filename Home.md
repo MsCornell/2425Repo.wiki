@@ -5,6 +5,7 @@ Welcome.
 # Important links
 
 1. [Teams 2425 Channel](https://teams.microsoft.com/l/channel/19%3AP7RZ8SF2mx8AItNAawSfYLud7IjAGWxbKL3SXEY2-CI1%40thread.tacv2/Cornell%20Teamwork?groupId=1e93f3d4-cfcf-4d18-94a6-5f6fe0c2d02b) for meetings and chats. 
+2. [Team Project Board](https://github.com/orgs/MsCornell/projects/1/views/1)
 
 # Teammates
 
