@@ -79,18 +79,23 @@ This shows the basic authentication flow when a user attempts to log in.
 ```mermaid
 sequenceDiagram
     User->>+AuthSystem: Attempt Login
-    AuthSystem->>+AuthSystem: Check if User is Remembered
-    alt User is Remembered
-        AuthSystem-->>-User: Bypass Login (Auto-login)
-    else User is Not Remembered
-        AuthSystem-->>User: Request Username and Password
-        User->>+AuthSystem: Submit Credentials
-        AuthSystem->>+Database: Validate Credentials
-        Database-->>-AuthSystem: Valid/Invalid Response
-        alt Credentials are Valid
-            AuthSystem-->>-User: Grant Access
-        else Credentials are Invalid
-            AuthSystem-->>-User: Deny Access (Show Error)
+    alt Play as Guest
+    AuthSystem->>User: Grant Access
+    else Play as Login
+        critical User Login
+        AuthSystem->>+AuthSystem: Check if User is Remembered
+        option User is Remembered
+            AuthSystem-->>-User: Auto-login
+        option User is Not Remembered
+            AuthSystem-->>User: Request Username and Password
+            User->>+AuthSystem: Submit Credentials
+            AuthSystem->>+Database: Validate Credentials
+            Database-->>-AuthSystem: Valid/Invalid Response
+            alt Credentials are Valid
+                AuthSystem-->>-User: Grant Access
+            else Credentials are Invalid
+                AuthSystem-->>-User: Deny Access (Show Invalid Error)
+            end
         end
     end
 ```
