@@ -80,7 +80,7 @@ This shows the basic authentication flow when a user attempts to log in.
 sequenceDiagram
     User->>+AuthSystem: Attempt Login
     alt Play as Guest
-    AuthSystem->>User: Grant Access
+    AuthSystem-->>User: Grant Access
     else Play as Login
         critical User Login
         AuthSystem->>+AuthSystem: Check if User is Remembered
