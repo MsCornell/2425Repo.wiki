@@ -10,6 +10,8 @@ Most of the work can be done in VS Code or in a browser.
 
 Using SQLCMD, we can run our solution in any environment.
 
+Introduction [video](https://youtu.be/4CPdFs74Pkg)
+
 > Prerequisite: [Docker](https://www.docker.com/get-started/)
 
 ## Syntax
