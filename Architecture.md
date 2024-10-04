@@ -1,5 +1,3 @@
-# Architecture
-
 This outlines the components in a simple Tic Tac Toe game. It uses Mermaid for class diagrams, which can be edited [here](https://mermaid.live/edit).
 
 ## Overview
