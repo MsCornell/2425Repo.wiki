@@ -53,3 +53,12 @@ Image from An Introduction: Reinforcement Learning by Sutton & Barto.
 
 ### Adversarial Search
  
+Adversarial Search uses min-max formulation. It evaluates the best move by assuming that the opponent plays optimally to minimize the player's gain.
+
+A model is trained to approximate the value of each node in a low depth tree. Alpha/Beta pruning can be employed to optimize the algorithm by eliminating branches that will not affect the final decision. 
+
+#### Advantages:
+1. Provides optimal solutions in games with deterministic outcomes. 
+
+#### Disadvantages:
+1. Computationally expensive.
