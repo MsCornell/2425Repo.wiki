@@ -41,7 +41,8 @@ MCTS uses Monte Carlo simulation to accumulate value estimates to guide towards 
 
 <figure>
   <img src="https://miro.medium.com/v2/resize:fit:1382/format:webp/1*llm1_-xWFdE0rCBGmte4sA.png" alt="MCTS illustration">
-*Image from An Introduction: Reinforcement Learning by Sutton & Barto.*
+</figure>
+Image from An Introduction: Reinforcement Learning by Sutton & Barto.
 
 #### Advantages:
 1. Computationally efficient because it does not require a complete game tree.
