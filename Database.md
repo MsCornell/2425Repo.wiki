@@ -1,4 +1,4 @@
-In this application we use SQL Server. 
+In this application we are using SQL Server. 
 
 ## Data Model
 
@@ -6,7 +6,62 @@ This data model is a sample representing the structure of the Tic Tac Toe game. 
 
 ![image](https://github.com/user-attachments/assets/b13f10d1-2dcb-4edb-9784-f396ff8908f6)
 
+```mermaid
+classDiagram
+    Character <|-- Board
+    Character <|-- Game
+    Player <|-- Game
+    Game <|-- GameBoard
+    Board <|-- GameBoard
+    AuditOperation <|-- PlayerAudit
+    Board : int id
+    Board : datetime Started
+    Board : datetime Ended
+    Board: char BoardWinner
+    Board: cells 1-9
 
+    class Character{
+      char Character
+    }
+    class Game{
+        int	id
+        datetime	Started
+        datetime	Ended
+        tinyint	NextBoard
+        char	Next Player
+        char	AiCharacter
+        int	PlayerId
+        char	PlayerCharacter
+        char	GameWinner
+    }
+    class Player{
+      int id (key)
+        varchar(150)	OauthID
+        varchar(150)	Name
+        datetime	Created
+        varchar(150)	_username
+        varchar(150)	_password
+
+    }
+
+    class GameBoard {
+        int Gameid
+        int Boardid
+        tinyint Position
+    }
+
+    class PlayerAudit{
+        datetime	Date
+int	Playerid
+int	Operationid
+
+    }
+
+    class AuditOperation{
+        int id (key)
+        varchar(50) name
+    }
+```
 ## Entity description
 
 ### Player
