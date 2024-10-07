@@ -104,8 +104,8 @@ int	Operationid
 | Column         | Description                                |
 |-|-|
 | Board.id       | Unique identifier for the Ultimate Tic Tac Toe board   |
-| Board.Started  | Timestamp when the board was initialized |
-| Board.Ended    | Timestamp when when the board ended  |
+| Board.Started  |  |
+| Board.Ended    |   |
 | Board.BoardWinner | The board winner of the game (eg."X", "O", "C")|
 | Board.Cell1 | The content of cell 1 |
 | Board.Cell2 | The content of cell 2 |
@@ -127,4 +127,4 @@ int	Operationid
 |-|-|
 | Game_Board.Gameid  | Unique identifier for each game  |
 | Game_Board.Boardid | Unique identifier for the Ultimate Tic Tac Toe board  |
-| Game_Board.Position | The position on the Ultimate Tic Tac Toe board (1-9) where the move was made  |
+| Game_Board.Position | The position on the Ultimate Tic Tac Toe board where the move was made  |
