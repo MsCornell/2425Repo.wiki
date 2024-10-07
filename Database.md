@@ -65,35 +65,65 @@ int	Operationid
 ## Entity description
 
 ### Player
-|Column|Description|
+| Column         | Description                              |
 |-|-|
-|Player.PlayerId|Unique identifier for the player|
-|Player.PlayerName|The name of the player|
-|Player.TotalWins|The number of games the player has won|
-|Player.TotalLosses|The number of games the player has lost|
-
-### Player
-| Column         | Description                                |
-|-|-|
-| Player.id      | Unique identifier for the player            |
-| Player.OauthID | External authentication ID for the player   |
+| Player.id      | Unique identifier for each player                |
+| Player.Oauthid | Unique open authentication identifier for the player   |
 | Player.Name    | The name of the player                      |
-| Player.Created | Date and time when the player was created   |
-| Player._username | The username used for login                |
-| Player._password | The password used for login (hashed)       |
+| Player.Created | Timestamp when the player account was created       |
+| Player._username | The username the player used for login    |
+| Player._password | The password the player used for login    |
+
+### Player_Audit
+| Column         | Description                          |
+|-|-|
+| Player_Audit.Date    | Timestamp when the audit record occurred |
+| Player_Audit.Playerid | Unique identifier for the player being audited |
+| Player_Audit.Operationid | The operation being audited |
+
+### Audit_Operation
+| Column         | Description                                   |
+|-|-|
+| Audit_Operation.id      | Unique identifier for each operation |
+| Audit_Operation.Name    | Name of the operation                |
 
 ### Game
-|Column|Description|
+| Column         | Description                                  |
 |-|-|
-|Game.GameId|Unique identifier for each game|
-|Game.Status|The current status of the game (e.g., "InProgress", "Completed")|
-|Game.StartTime|Timestamp when the game started|
-|Game.EndTime|Timestamp when the game ended|
+| Game.id        | Unique identifier for each game              |
+| Game.Started   | Timestamp when the game started              |
+| Game.Ended     | Timestamp when the game ended                |
+| Game.NextBoard | The Ultimate Tic Tac Toe board where the next move will be made   |
+| Game.NextPlayer | The character of next player (eg."X", "O")  |
+| Game.AiCharacter | AI player’s character in the game          |
+| Game.Playerid  | Unique identifier for the human player       |
+| Game.PlayerCharacter | Human player’s character in the game   |
+| Game.GameWinner | The final winner of the game (eg."X", "O", "C")                  |
 
-### Move
-|Column|Description|
+### Board
+| Column         | Description                                |
 |-|-|
-|Move.MoveId|Unique identifier for each move|
-|Move.PlayerId|The player who made the move|
-|Move.Position|The position on the Tic Tac Toe board (1-9) where the move was made|
-|Move.MoveTime|Timestamp when the move was made|
+| Board.id       | Unique identifier for the Ultimate Tic Tac Toe board   |
+| Board.Started  | Timestamp when the board was initialized |
+| Board.Ended    | Timestamp when when the board ended  |
+| Board.BoardWinner | The board winner of the game (eg."X", "O", "C")|
+| Board.Cell1 | |
+| Board.Cell2 | |
+| Board.Cell3 | |
+| Board.Cell4 | |
+| Board.Cell5 | |
+| Board.Cell6 | |
+| Board.Cell7 | |
+| Board.Cell8 | |
+
+### Characters
+| Column         | Description                                |
+|-|-|
+| Characters.Character | The character used by the player  |
+
+### Game_Board
+| Column         | Description                                |
+|-|-|
+| Game_Board.Gameid  | Unique identifier for each game  |
+| Game_Board.Boardid | Unique identifier for the board  |
+| Game_Board.Position | The position on the Tic Tac Toe board (1-9) where the move was made  |
