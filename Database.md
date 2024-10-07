@@ -64,7 +64,7 @@ int	Operationid
 ```
 ## Entity description
 
-### Playe
+### Player
 |Column|Description|
 |-|-|
 |Player.PlayerId|Unique identifier for the player|
