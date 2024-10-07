@@ -6,29 +6,6 @@ This data model is a sample representing the structure of the Tic Tac Toe game. 
 
 ![image](https://github.com/user-attachments/assets/b13f10d1-2dcb-4edb-9784-f396ff8908f6)
 
-```mermaid
-erDiagram
-    Player ||--o{ Game : plays
-    Player {
-        string PlayerId
-        string PlayerName
-        int TotalWins
-        int TotalLosses
-    }
-    Game ||--|{ Move : contains
-    Game {
-        int GameId
-        string Status
-        datetime StartTime
-        datetime EndTime
-    }
-    Move {
-        int MoveId
-        string PlayerId
-        int Position
-        datetime MoveTime
-    }
-```
 
 ## Entity description
 
