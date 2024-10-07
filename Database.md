@@ -72,6 +72,16 @@ int	Operationid
 |Player.TotalWins|The number of games the player has won|
 |Player.TotalLosses|The number of games the player has lost|
 
+### Player
+| Column         | Description                                |
+|-|-|
+| Player.id      | Unique identifier for the player            |
+| Player.OauthID | External authentication ID for the player   |
+| Player.Name    | The name of the player                      |
+| Player.Created | Date and time when the player was created   |
+| Player._username | The username used for login                |
+| Player._password | The password used for login (hashed)       |
+
 ### Game
 |Column|Description|
 |-|-|
