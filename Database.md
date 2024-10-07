@@ -107,23 +107,24 @@ int	Operationid
 | Board.Started  | Timestamp when the board was initialized |
 | Board.Ended    | Timestamp when when the board ended  |
 | Board.BoardWinner | The board winner of the game (eg."X", "O", "C")|
-| Board.Cell1 | |
-| Board.Cell2 | |
-| Board.Cell3 | |
-| Board.Cell4 | |
-| Board.Cell5 | |
-| Board.Cell6 | |
-| Board.Cell7 | |
-| Board.Cell8 | |
+| Board.Cell1 | The content of cell 1 |
+| Board.Cell2 | The content of cell 2 |
+| Board.Cell3 | The content of cell 3 |
+| Board.Cell4 | The content of cell 4 |
+| Board.Cell5 | The content of cell 5 |
+| Board.Cell6 | The content of cell 6 |
+| Board.Cell7 | The content of cell 7 |
+| Board.Cell8 | The content of cell 8 |
+| Board.Cell9 | The content of cell 9 |
 
 ### Characters
 | Column         | Description                                |
 |-|-|
-| Characters.Character | The character used by the player  |
+| Characters.Character | The in-game character for the player  |
 
 ### Game_Board
 | Column         | Description                                |
 |-|-|
 | Game_Board.Gameid  | Unique identifier for each game  |
-| Game_Board.Boardid | Unique identifier for the board  |
-| Game_Board.Position | The position on the Tic Tac Toe board (1-9) where the move was made  |
+| Game_Board.Boardid | Unique identifier for the Ultimate Tic Tac Toe board  |
+| Game_Board.Position | The position on the Ultimate Tic Tac Toe board (1-9) where the move was made  |
