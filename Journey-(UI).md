@@ -3,7 +3,7 @@ This page is for UI/UX mock ups.
 A simple user flow.
 
 ```mermaid
-flowchart LR
+flowchart TD
     Start[Log In] --> StartGame[Start a Game]
     StartGame --> PlayGame[Play a Game]
     PlayGame --> EndGame[End the Game]
