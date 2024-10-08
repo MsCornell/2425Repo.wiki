@@ -17,7 +17,7 @@ Welcome.
 |[Lutian Wang](mailto:lw796@cornell.edu)|Data Eng [App Eng]|||Yes|
 |[Yuanze Bao](mailto:yb326@cornell.edu)|App Eng||||
 |[Richard/Guanlin Chen](mailto:gc579@cornell.edu)|App Eng|Yes|||
-|[Mingyi Shao](mailto:ms3737@cornell.edu)|App Eng||||
+|[Mingyi Shao](mailto:ms3737@cornell.edu)|App Eng||||Yes
 
 
 # Normal Team Roles
