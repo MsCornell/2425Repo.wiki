@@ -1,5 +1,3 @@
-# Machine Learning
-
 The Tic Tac Toe game includes a Machine Learning (ML) service designed to enhance the gameplay experience by suggesting optimal moves for the opponent. This service is hosted remotely and is called directly from the client application during the game.
 
 ## Gameplay Integration with Machine Learning
