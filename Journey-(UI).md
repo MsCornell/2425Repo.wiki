@@ -20,7 +20,7 @@ Show things like where the navigation is, where error messages appear, if things
 Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f1faee-a8dadc-457b9d-1d3557)
 
 ![image](https://github.com/user-attachments/assets/751519cf-c858-4aed-b36d-2d8f69e4b961)
-
+![](https://coolors.co/000000-ffffff-e6e6e6-809ed3)
 ## Overview: Assets
 
 Include fonts you want to use, thickness of lines, if you have a CSS package in mind, etc. 
