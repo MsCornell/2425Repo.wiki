@@ -6,14 +6,13 @@ A simple user flow.
 flowchart LR
     Start[Sign Up] --> LogIn[Log In]
     LogIn --> StartGame[Start a Game]
-    StartGame --> PlayGameHuman[Play a Game with Human]
-    StartGame --> PlayGameAI[Play a Game with AI]
-    PlayGameHuman --> EndGame[End the Game]
-    PlayGameAI --> EndGame[End the Game]
+    StartGame --> PlayGame[Play a Game with Human/AI]
+    ReviewLeaderboard --> StartGame[Start a New Game]
+    PlayGame --> EndGame[End the Game]
     EndGame --> ReviewLeaderboard[Review Leaderboard]
     EndGame --> Quit[Quit/Sign Out]
     EndGame --> StartGame
-    ReviewLeaderboard --> StartGame[Start a New Game]
+   
 ```
 
 ## Overview: Parts of the UI
