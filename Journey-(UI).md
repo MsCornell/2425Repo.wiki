@@ -36,11 +36,11 @@ Include fonts you want to use, thickness of lines, if you have a CSS package in 
 
 ## Page: Start Game
 
-Provide a wireframe
+![2 drawio](https://github.com/user-attachments/assets/ec7bac8d-bed4-43a9-a4d1-54301c51b336)
 
 ## Page: Play Game
 
-Provide a wireframe
+![3 drawio](https://github.com/user-attachments/assets/414c17dd-a6d0-4312-b983-d4dccdf200ee)
 
 ## Page: Leaderboard
 
