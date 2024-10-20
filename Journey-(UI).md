@@ -3,10 +3,13 @@ This page is for UI/UX mock ups.
 A simple user flow.
 
 ```mermaid
-flowchart TD
-    Start[Log In] --> StartGame[Start a Game]
-    StartGame --> PlayGame[Play a Game]
-    PlayGame --> EndGame[End the Game]
+flowchart LR
+    Start[Sign Up] --> LogIn[Log In]
+    LogIn --> StartGame[Start a Game]
+    StartGame --> PlayGameHuman[Play a Game with Human]
+    StartGame --> PlayGameAI[Play a Game with AI]
+    PlayGameHuman --> EndGame[End the Game]
+    PlayGameAI --> EndGame[End the Game]
     EndGame --> ReviewLeaderboard[Review Leaderboard]
     ReviewLeaderboard --> StartGame[Start a New Game]
 ```
