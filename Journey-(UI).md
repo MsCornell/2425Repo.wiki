@@ -11,6 +11,8 @@ flowchart LR
     PlayGameHuman --> EndGame[End the Game]
     PlayGameAI --> EndGame[End the Game]
     EndGame --> ReviewLeaderboard[Review Leaderboard]
+    EndGame --> Quit[Quit/Sign Out]
+    EndGame --> StartGame
     ReviewLeaderboard --> StartGame[Start a New Game]
 ```
 
