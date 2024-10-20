@@ -27,7 +27,13 @@ Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f
 
 ## Overview: Assets
 
-Include fonts you want to use, thickness of lines, if you have a CSS package in mind, etc. 
+Please include the fonts you want to use, the thickness of the lines, whether you have a CSS package in mind, etc. 
+
+## Page: Sign Up Account
+
+<img width="311" height = "570" alt="signup" src="https://github.com/user-attachments/assets/e14ca535-7eba-429f-a8e0-cfa00789fb0b">
+<img width="311" alt="sign up with email" src="https://github.com/user-attachments/assets/5ff28b49-7f0f-4753-8355-a3946dd66703">
+
 
 ## Page: User Login
 
