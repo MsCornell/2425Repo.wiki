@@ -43,13 +43,12 @@ Include fonts you want to use, thickness of lines, if you have a CSS package in 
 ![3 drawio](https://github.com/user-attachments/assets/414c17dd-a6d0-4312-b983-d4dccdf200ee)
 
 ## Page: Leaderboard
+![1 drawio](https://github.com/user-attachments/assets/bf673cb0-e615-466d-994c-5891ae7073fb)
 
-Provide a wireframe
+<img width="283" alt="LEADERBOARD" src="https://github.com/user-attachments/assets/dacd65ec-e82f-4e6f-9715-1d32b33c7a3f">
 
 > Are there other pages you should include?
 
 Wireframes can easily be [made at draw.io](https://app.diagrams.net/?libs=general;mockups#)
-
-![1 drawio](https://github.com/user-attachments/assets/bf673cb0-e615-466d-994c-5891ae7073fb)
 
 > Remember that wire frames are intended to guide the UI development, not dictate it. If you want pixel-perfect reproduction, wireframes are the wrong tool - you need to create interactive mockups, but avoid this if you can because it can make development slow down.
