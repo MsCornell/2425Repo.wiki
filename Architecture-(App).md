@@ -76,11 +76,7 @@ This shows the basic authentication flow when a user attempts to log in.
 
 ```mermaid
 sequenceDiagram
-    alt Play as Guest
-   User->>+AuthSystem: Attempt Login by Guest
-   AuthSystem-->>-User: Grant Access
-   else Play as Login
-   User->>+AuthSystem: Attempt Login by Account
+    User->>+AuthSystem: Attempt Login by Account
        critical User Login
        AuthSystem->>+AuthSystem: Check if User is Remembered
        option User is Remembered
@@ -95,6 +91,5 @@ sequenceDiagram
            else Credentials are Invalid
                AuthSystem-->>-User: Deny Access (Show Invalid Error)
            end
-       end
-   end
+    end
 ```
