@@ -31,7 +31,8 @@ Include fonts you want to use, thickness of lines, if you have a CSS package in 
 
 ## Page: User Login
 
-Provide a wireframe
+<img width="311" height = "405" alt="lgin" src="https://github.com/user-attachments/assets/86cbfea3-ed37-43d6-afec-d3f4ac08b22f">
+<img width="311" alt="main" src="https://github.com/user-attachments/assets/287ace92-2d98-477c-9641-2864e30db9c5">
 
 ## Page: Start Game
 
