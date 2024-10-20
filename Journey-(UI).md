@@ -29,6 +29,10 @@ Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f
 
 Please include the fonts you want to use, the thickness of the lines, whether you have a CSS package in mind, etc. 
 
+## Page: Starter
+<img width="311" alt="starter" src="https://github.com/user-attachments/assets/f01d3ea4-2f6c-4dc1-a346-0b588ef1f6be">
+
+
 ## Page: Sign Up Account
 
 <img width="311" height = "570" alt="signup" src="https://github.com/user-attachments/assets/e14ca535-7eba-429f-a8e0-cfa00789fb0b">
@@ -39,6 +43,9 @@ Please include the fonts you want to use, the thickness of the lines, whether yo
 
 <img width="311" height = "405" alt="lgin" src="https://github.com/user-attachments/assets/86cbfea3-ed37-43d6-afec-d3f4ac08b22f">
 <img width="311" alt="main" src="https://github.com/user-attachments/assets/287ace92-2d98-477c-9641-2864e30db9c5">
+
+## Page: Reset Password
+<img width="596" alt="resetpwd" src="https://github.com/user-attachments/assets/99374018-6afc-4c2d-8921-c14271aa4839">
 
 ## Page: Start Game
 
