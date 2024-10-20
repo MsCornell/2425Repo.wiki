@@ -18,6 +18,7 @@ flowchart LR
 ## Overview: Parts of the UI
 
 Show things like where the navigation is, where error messages appear, if things collapse or not. 
+We do not have these so far, but may have afterwards.
 
 ## Overview: Color palette
 
