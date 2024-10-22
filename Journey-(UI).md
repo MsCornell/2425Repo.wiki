@@ -3,7 +3,7 @@ This page is for UI/UX mock ups.
 A simple user flow.
 
 ```mermaid
-flowchart LD
+flowchart TD
     User[User] --> NewUser{New User}
     NewUser{New User} -->|Yes| SignUp[Sign Up]
     NewUser -->|No| LogIn[Log In]
