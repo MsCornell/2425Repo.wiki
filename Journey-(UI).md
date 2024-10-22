@@ -10,11 +10,11 @@ flowchart TD
     SignUp --> LogIn[Log In]
     LogIn --> StartGame[Start a Game]
     StartGame --> PlayGame[Play a Game with Human/AI]
-    ReviewLeaderboard --> StartGame[Start a New Game]
     PlayGame --> EndGame[End the Game]
     EndGame --> ReviewLeaderboard[Review Leaderboard]
-    EndGame --> Quit[Quit/Sign Out]
-    EndGame --> StartGame
+    ReviewLeaderboard --> PlayNew{Play a New Game}
+    PlayNew --> |NO| Quit[Quit/Sign Out]
+    PlayNew --> |YES| StartGame
    
 ```
 
