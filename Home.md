@@ -14,7 +14,7 @@ Welcome.
 |-|-|-|-|-|-|-|-|
 | [Sasha Rabeno](mailto:ar2525@cornell.edu) | Project | Yes ||||| |
 | [Iris/Zixuan Wang](mailto:zw655@cornell.edu) | Data ||| Yes ||| |
-| [Lutian Wang](mailto:lw796@cornell.edu) | Data, App, ML ||||| Yes || |
+| [Lutian Wang](mailto:lw796@cornell.edu) | Data, App, ML ||||Yes||| |
 | [Yuanze Bao](mailto:yb326@cornell.edu) | App ||||| | Yes |
 | [Richard/Guanlin Chen](mailto:gc579@cornell.edu) | App || Yes |||| |
 | [Mingyi Shao](mailto:ms3737@cornell.edu) | App ||||| Yes | |
