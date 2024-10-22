@@ -3,8 +3,11 @@ This page is for UI/UX mock ups.
 A simple user flow.
 
 ```mermaid
-flowchart TD
-    Start[Sign Up] --> LogIn[Log In]
+flowchart LD
+    User[User] --> NewUser{New User}
+    NewUser{New User} -->|Yes| SignUp[Sign Up]
+    NewUser -->|No| LogIn[Log In]
+    SignUp --> LogIn[Log In]
     LogIn --> StartGame[Start a Game]
     StartGame --> PlayGame[Play a Game with Human/AI]
     ReviewLeaderboard --> StartGame[Start a New Game]
