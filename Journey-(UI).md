@@ -3,19 +3,42 @@ This page is for UI/UX mock ups.
 A simple user flow.
 
 ```mermaid
-flowchart TD
-    User[User] --> NewUser{New User}
-    NewUser{New User} -->|Yes| SignUp[Sign Up]
-    NewUser -->|No| LogIn[Log In]
-    SignUp --> LogIn[Log In]
-    LogIn --> StartGame[Start a Game]
-    StartGame --> PlayGame[Play a Game with Human/AI]
-    PlayGame --> EndGame[End the Game]
-    EndGame --> ReviewLeaderboard[Review Leaderboard]
-    ReviewLeaderboard --> PlayNew{Play a New Game}
-    PlayNew --> |NO| Quit[Quit/Sign Out]
-    PlayNew --> |YES| StartGame
-   
+---
+title: Create User
+---
+flowchart LR
+    start([Start]) --> Q{New User?}
+    Q -->|Yes| SignUp[Sign Up]
+    Q -->|No| LogIn[Log In]
+    SignUp --> LogIn
+    LogIn --> stop([Stop])
+```
+
+```mermaid
+---
+title: Existing User
+---
+flowchart LR
+    start([Start]) --> Q1{Remember?}
+    Q1 -->|Yes| Home[Home]
+    Q1 -->|No| LogIn[Log In]
+    LogIn[Log In] --> Q2{Success?}
+    Q2 -->|Yes| Home[Home]
+    Q2 -->|No| LogIn[Log In]
+    Home --> stop([Stop])
+```
+
+```mermaid
+---
+title: Play Game
+---
+flowchart LR
+    start([Start]) --> Setup[Setup Game]
+    Setup --> Play[Play]
+    Play --> Q1{Play Again?}
+    Q1 -->|Yes| Setup
+    Q1 -->|No| Leaderboard[Leaderboard]
+    Leaderboard --> stop([Stop])
 ```
 
 ## Overview: Parts of the UI
