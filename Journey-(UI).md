@@ -41,6 +41,23 @@ flowchart LR
     Leaderboard --> stop([Stop])
 ```
 
+```mermaid
+---
+title: Select Game Model 
+---
+flowchart LR
+    start([Start]) --> Q1{Game Model}
+    Q1 -->|Play with Human| PlayGame[Play the Game with Other Player]
+    Q1 -->|Play with AI| Q2{Difficulty?}
+    Q2 -->|Easy| EasyGame[Play the Game with Easy AI]
+    Q2 -->|Medium| MediumGame[Play the Game with Medium AI]
+    Q2 -->|Hard| HardGame[Play the Game with Hard AI]
+    PlayGame --> stop([Stop])
+    EasyGame --> stop([Stop])
+    MediumGame --> stop([Stop])
+    HardGame --> stop([Stop])
+```
+
 ## Overview: Parts of the UI
 
 Show things like where the navigation is, where error messages appear, if things collapse or not. 
