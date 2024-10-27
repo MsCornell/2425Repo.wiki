@@ -80,6 +80,8 @@ Please include the fonts you want to use, the thickness of the lines, whether yo
 ## Page: Play Game
 
 ![3 drawio](https://github.com/user-attachments/assets/414c17dd-a6d0-4312-b983-d4dccdf200ee)
+<img height = "700" width="500" alt="gameui" src="https://github.com/user-attachments/assets/04dc0482-a4dc-4818-baad-e680b4849af9">
+
 
 ## Page: Leaderboard
 ![1 drawio](https://github.com/user-attachments/assets/bf673cb0-e615-466d-994c-5891ae7073fb)
