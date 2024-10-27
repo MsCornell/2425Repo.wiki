@@ -30,7 +30,7 @@ flowchart LR
 
 ```mermaid
 ---
-title: Player Sign Up
+title: User Sign Up
 ---
 flowchart LR
     start([Start]) --> Q1{Sign Up Method}
