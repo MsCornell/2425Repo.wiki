@@ -45,6 +45,16 @@ flowchart LR
 
 ```mermaid
 ---
+title: Reset Password
+---
+flowchart LR
+    start([Start]) --> RbyE[Reset by Email]
+    RbyE --> ENP[Enter New Password]
+    ENP --> stop([Stop])
+```
+
+```mermaid
+---
 title: Play Game
 ---
 flowchart LR
