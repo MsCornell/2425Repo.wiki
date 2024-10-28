@@ -44,7 +44,7 @@ Ultra Tic Tac Toe is a multi-stage Tic Tac Toe game played across multiple board
 
 ## Winning
 
-A player wins by having three of their symbols aligned in a row, column, or diagonal. Below are examples of winning boards and a draw (cat's game):
+A player wins by having three of their symbols aligned in a row, column, or diagonal. Below are examples of winning boards and a draw (cat's game). It is the same for both the small board and the whole board:
 
 ### Row win for X
 
