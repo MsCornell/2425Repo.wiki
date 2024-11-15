@@ -11,6 +11,48 @@ classDiagram
     Player <|-- Game
     Game <|-- GameBoard
     Board <|-- GameBoard
+    Board : int id
+    Board : datetime Started
+    Board : datetime Ended
+    Board: char BoardWinner
+
+    class Character{
+      char Character
+    }
+    class Game{
+        int	id
+        datetime	Started
+        datetime	Ended
+        int	    GameScore
+        varchar(15) GameMode
+        bool	AiCharacter
+        int	PlayerId
+        char	PlayerCharacter
+        char	GameWinner
+    }
+    class Player{
+      int id (key)
+        varchar(150)	OauthID
+        varchar(150)	Name
+        datetime	Created
+        varchar(150)	_username
+        varchar(150)	_password
+
+    }
+
+    class GameBoard {
+        int Gameid
+        int Boardid
+    }
+```
+
+```mermaid
+classDiagram
+    Character <|-- Board
+    Character <|-- Game
+    Player <|-- Game
+    Game <|-- GameBoard
+    Board <|-- GameBoard
     AuditOperation <|-- PlayerAudit
     Board : int id
     Board : datetime Started
