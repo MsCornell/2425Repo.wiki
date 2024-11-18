@@ -37,6 +37,7 @@ classDiagram
         datetime	Created
         varchar(150)	_username
         varchar(150)	_password
+        int             cumulative_score
 
     }
 
