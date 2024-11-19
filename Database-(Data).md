@@ -12,8 +12,6 @@ classDiagram
     Game <|-- GameBoard
     Board <|-- GameBoard
     Board : int id
-    Board : datetime Started
-    Board : datetime Ended
     Board: char BoardWinner
 
     class Character{
