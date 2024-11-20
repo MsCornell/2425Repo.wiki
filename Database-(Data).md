@@ -3,7 +3,7 @@ In this application we are using SQL Server.
 ## Data Model
 
 This data model is a sample representing the structure of the Tic Tac Toe game. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit).
-
+### Lastest Data Model
 ```mermaid
 classDiagram
     Character <|-- Board
@@ -44,7 +44,7 @@ classDiagram
         date CreatedAt
     }
 ```
-
+### Old Data Model
 ```mermaid
 classDiagram
     Character <|-- Board
