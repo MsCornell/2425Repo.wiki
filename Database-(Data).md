@@ -41,7 +41,6 @@ classDiagram
     class GameBoard {
         int Gameid
         int Boardid
-        datetime CreatedAt
     }
 ```
 ### Old Data Model
