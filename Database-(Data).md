@@ -35,13 +35,13 @@ classDiagram
         datetime	Created
         varchar(150)	_username
         varchar(150)	_password
-        int             cumulative_score
 
     }
 
     class GameBoard {
         int Gameid
         int Boardid
+        date CreatedAt
     }
 ```
 
