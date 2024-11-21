@@ -51,60 +51,53 @@ erDiagram
 ```mermaid
 erDiagram
     GameBoardDetail {
-        GameId int
-        BoardId int
-        BoardWinner string
+        int GameId "Foreign Key to Game(Id)"
+        int BoardId "Foreign Key to Board(Id)"
+        char BoardWinner "Winner of the Board ('X', 'O', '-')"
     }
 
     GameDetail {
-        GameId int
-        PlayerName string
-        PlayerCharacter string
-        AiCharacter string
-        GameMode string
-        Started datetime
-        Ended datetime
-        GameWinner string
-        GameScore int
+        int GameId "Foreign Key to Game(Id)"
+        varchar PlayerName "Name of the Player"
+        varchar PlayerCharacter "Player's Chosen Character"
+        bit AiCharacter "AI or Human (0/1)"
+        varchar GameMode "Mode of the Game"
+        datetime Started "Game Start Time"
+        datetime Ended "Game End Time"
+        char GameWinner "Winner ('X', 'O', '-')"
+        int GameScore "Score of the Game"
     }
 
     PlayerWinRate {
-        PlayerId int
-        PlayerName string
-        GameMode string
-        TotalGamesInMode int
-        WinsInMode int
-        WinRateInMode float
-        TotalGames int
-        TotalWins int
-        OverallWinRate float
-    }
-
-    Game {
-        Id int
-        PlayerId int
-        PlayerCharacter string
-        AiCharacter string
-        GameMode string
-        Started datetime
-        Ended datetime
-        GameWinner string
-        GameScore int
+        int PlayerId "Foreign Key to Player(Id)"
+        varchar PlayerName "Name of the Player"
+        varchar GameMode "Mode of the Game"
+        int TotalGamesInMode "Number of Games Played in Mode"
+        int WinsInMode "Number of Wins in Mode"
+        float WinRateInMode "Win Rate in Mode (%)"
+        int TotalGames "Total Number of Games Played"
+        int TotalWins "Total Number of Wins"
+        float OverallWinRate "Overall Win Rate (%)"
     }
 
     Player {
-        Id int
-        Name string
+        int Id "Primary Key, Auto-increment"
+        varchar Name "Player's Name"
+    }
+
+    Game {
+        int Id "Primary Key, Auto-increment"
+        varchar GameMode "Mode of the Game"
     }
 
     Board {
-        Id int
-        BoardWinner string
+        int Id "Primary Key, Auto-increment"
+        char BoardWinner "Winner of the Board ('X', 'O', '-')"
     }
 
     Game_Board {
-        GameId int
-        BoardId int
+        int GameId "Composite Primary Key, Foreign Key to Game(Id)"
+        int BoardId "Composite Primary Key, Foreign Key to Board(Id)"
     }
 
     GameBoardDetail ||--o{ Game : "Based On"
