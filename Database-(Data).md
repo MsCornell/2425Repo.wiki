@@ -5,43 +5,47 @@ In this application we are using SQL Server.
 This data model is a sample representing the structure of the Tic Tac Toe game. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit).
 ### Lastest Data Model
 ```mermaid
-classDiagram
-    Character <|-- Board
-    Character <|-- Game
-    Player <|-- Game
-    Game <|-- GameBoard
-    Board <|-- GameBoard
-    Board : int id
-    Board: char BoardWinner
-
-    class Character{
-      char Character
-    }
-    class Game{
-        int	id
-        datetime	Started
-        datetime	Ended
-        int	    GameScore
-        varchar(15) GameMode
-        bool	AiCharacter
-        int	PlayerId
-        char	PlayerCharacter
-        char	GameWinner
-    }
-    class Player{
-      int id (key)
-        varchar(150)	OauthID
-        varchar(150)	Name
-        datetime	Created
-        varchar(150)	_username
-        varchar(150)	_password
-
+erDiagram
+    Player {
+        int Id "Primary Key, Auto-increment"
+        varchar Name "Player's Name"
+        datetime Created "Account Creation Date"
+        varchar _username "Unique Username"
+        varchar _password "Player's Password"
     }
 
-    class GameBoard {
-        int Gameid
-        int Boardid
+    Game {
+        int Id "Primary Key, Auto-increment"
+        datetime Started "Game Start Time"
+        datetime Ended "Game End Time"
+        bit AiCharacter "AI or Human (0/1)"
+        int PlayerId "Foreign Key to Player(Id)"
+        varchar PlayerCharacter "Foreign Key to Character(CharacterName)"
+        char GameWinner "Winner ('X', 'O', '-')"
+        varchar GameMode "Game Mode"
+        int GameScore "Score of the Game"
     }
+
+    Board {
+        int Id "Primary Key, Auto-increment"
+        char BoardWinner "Winner of the Board ('X', 'O', '-')"
+    }
+
+    Character {
+        varchar CharacterName "Primary Key, Character ('X', 'O')"
+    }
+
+    Game_Board {
+        int GameId "Composite Primary Key, Foreign Key to Game(Id)"
+        int BoardId "Composite Primary Key, Foreign Key to Board(Id)"
+    }
+
+    Player ||--o{ Game : "plays"
+    Game ||--|| Character : "uses"
+    Game ||--o{ Board : "contains"
+    Board ||--|| Character : "can be won by"
+    Game_Board ||--|| Game : "links"
+    Game_Board ||--|| Board : "links"
 ```
 ### Views
 ```mermaid
