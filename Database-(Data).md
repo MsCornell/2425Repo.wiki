@@ -43,6 +43,77 @@ classDiagram
         int Boardid
     }
 ```
+### Views
+```mermaid
+erDiagram
+    GameBoardDetail {
+        GameId int
+        BoardId int
+        BoardWinner string
+    }
+
+    GameDetail {
+        GameId int
+        PlayerName string
+        PlayerCharacter string
+        AiCharacter string
+        GameMode string
+        Started datetime
+        Ended datetime
+        GameWinner string
+        GameScore int
+    }
+
+    PlayerWinRate {
+        PlayerId int
+        PlayerName string
+        GameMode string
+        TotalGamesInMode int
+        WinsInMode int
+        WinRateInMode float
+        TotalGames int
+        TotalWins int
+        OverallWinRate float
+    }
+
+    Game {
+        Id int
+        PlayerId int
+        PlayerCharacter string
+        AiCharacter string
+        GameMode string
+        Started datetime
+        Ended datetime
+        GameWinner string
+        GameScore int
+    }
+
+    Player {
+        Id int
+        Name string
+    }
+
+    Board {
+        Id int
+        BoardWinner string
+    }
+
+    Game_Board {
+        GameId int
+        BoardId int
+    }
+
+    GameBoardDetail ||--o{ Game : "Based On"
+    GameBoardDetail ||--o{ Board : "Based On"
+    GameBoardDetail ||--o{ Game_Board : "Based On"
+
+    GameDetail ||--o{ Game : "Based On"
+    GameDetail ||--o{ Player : "Based On"
+
+    PlayerWinRate ||--o{ Player : "Based On"
+    PlayerWinRate ||--o{ Game : "Based On"
+
+```
 ### Old Data Model
 ```mermaid
 classDiagram
