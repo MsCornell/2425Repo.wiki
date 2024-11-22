@@ -213,17 +213,19 @@ erDiagram
 | `Player._password` | The password used by the player for login.             |
 
 ### Game
-| Column              | Description                                          |
-|---------------------|------------------------------------------------------|
-| `Game.id`           | Unique identifier for each game.                     |
-| `Game.Started`      | Timestamp when the game started.                     |
-| `Game.Ended`        | Timestamp when the game ended.                       |
-| `Game.AiCharacter`  | Specifies whether the AI or a human is playing (0 for human, 1 for AI). |
-| `Game.PlayerId`     | Foreign key linking to `Player.id`.                  |
+
+| Column                 | Description                                                                 |
+|------------------------|-----------------------------------------------------------------------------|
+| `Game.id`              | Unique identifier for each game.                                           |
+| `Game.Started`         | Timestamp when the game started.                                           |
+| `Game.Ended`           | Timestamp when the game ended.                                             |
+| `Game.AiCharacter`     | Specifies whether the AI or a human is playing (0 for human, 1 for AI).    |
+| `Game.PlayerId`        | Foreign key linking to `Player.id`.                                        |
 | `Game.PlayerCharacter` | Foreign key linking to `Character.CharacterName`. The character chosen by the player for the game. |
-| `Game.GameWinner`   | The winner of the game (`'X'`, `'O'`, or `'-'`).      |
-| `Game.GameMode`     | The mode of the game.                                |
-| `Game.GameScore`    | The score achieved in the game.                      |
+| `Game.GameWinner`      | The winner of the game (`'X'`, `'O'`, or `'-'`).                           |
+| `Game.GameMode`        | The mode of the game. If `AiCharacter` is 0, it can be `'Easy'`, `'Medium'`, or `'Hard'`. If `AiCharacter` is 1, the mode is `'Local'`. |
+| `Game.GameScore`       | The score achieved in the game.                                            |
+
 
 ### Board
 | Column            | Description                                            |
