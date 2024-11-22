@@ -200,69 +200,80 @@ erDiagram
     PlayerWinRate ||--o{ Game : "Based On"
 
 ```
-## Entity description
+
+## Entity Description
 
 ### Player
-| Column         | Description                              |
-|-|-|
-| Player.id      | Unique identifier for each player                |
-| Player.Oauthid | Unique open authentication identifier for the player   |
-| Player.Name    | The name of the player                      |
-| Player.Created | Timestamp when the player account was created       |
-| Player._username | The username the player used for login    |
-| Player._password | The password the player used for login    |
-
-### Player_Audit
-| Column         | Description                          |
-|-|-|
-| Player_Audit.Date    | Timestamp when the audit record occurred |
-| Player_Audit.Playerid | Unique identifier for the player being audited |
-| Player_Audit.Operationid | The operation being audited |
-
-### Audit_Operation
-| Column         | Description                                   |
-|-|-|
-| Audit_Operation.id      | Unique identifier for each operation |
-| Audit_Operation.Name    | Name of the operation                |
+| Column           | Description                                             |
+|------------------|---------------------------------------------------------|
+| `Player.id`      | Unique identifier for each player.                      |
+| `Player.Name`    | The name of the player.                                 |
+| `Player.Created` | Timestamp when the player account was created.          |
+| `Player._username` | The unique username used by the player for login.      |
+| `Player._password` | The password used by the player for login.             |
 
 ### Game
-| Column         | Description                                  |
-|-|-|
-| Game.id        | Unique identifier for each game              |
-| Game.Started   | Timestamp when the game started              |
-| Game.Ended     | Timestamp when the game ended                |
-| Game.NextBoard | The Ultimate Tic Tac Toe board where the next move will be made   |
-| Game.NextPlayer | The character of next player (eg."X", "O")  |
-| Game.AiCharacter | AI player’s character in the game          |
-| Game.Playerid  | Unique identifier for the human player       |
-| Game.PlayerCharacter | Human player’s character in the game   |
-| Game.GameWinner | The final winner of the game (eg."X", "O", "C")                  |
+| Column              | Description                                          |
+|---------------------|------------------------------------------------------|
+| `Game.id`           | Unique identifier for each game.                     |
+| `Game.Started`      | Timestamp when the game started.                     |
+| `Game.Ended`        | Timestamp when the game ended.                       |
+| `Game.AiCharacter`  | Specifies whether the AI or a human is playing (0 for human, 1 for AI). |
+| `Game.PlayerId`     | Foreign key linking to `Player.id`.                  |
+| `Game.PlayerCharacter` | Foreign key linking to `Character.CharacterName`. The character chosen by the player for the game. |
+| `Game.GameWinner`   | The winner of the game (`'X'`, `'O'`, or `'-'`).      |
+| `Game.GameMode`     | The mode of the game.                                |
+| `Game.GameScore`    | The score achieved in the game.                      |
 
 ### Board
-| Column         | Description                                |
-|-|-|
-| Board.id       | Unique identifier for the Ultimate Tic Tac Toe board   |
-| Board.Started  |  |
-| Board.Ended    |   |
-| Board.BoardWinner | The board winner of the game (eg."X", "O", "C")|
-| Board.Cell1 | The content of cell 1 |
-| Board.Cell2 | The content of cell 2 |
-| Board.Cell3 | The content of cell 3 |
-| Board.Cell4 | The content of cell 4 |
-| Board.Cell5 | The content of cell 5 |
-| Board.Cell6 | The content of cell 6 |
-| Board.Cell7 | The content of cell 7 |
-| Board.Cell8 | The content of cell 8 |
-| Board.Cell9 | The content of cell 9 |
+| Column            | Description                                            |
+|-------------------|--------------------------------------------------------|
+| `Board.id`        | Unique identifier for each board.                      |
+| `Board.BoardWinner` | The winner of the board (`'X'`, `'O'`, or `'-'`).     |
 
-### Characters
-| Column         | Description                                |
-|-|-|
-| Characters.Character | The in-game character for the player  |
+### Character
+| Column               | Description                                         |
+|----------------------|-----------------------------------------------------|
+| `Character.CharacterName` | Primary key representing the in-game character (`'X'` or `'O'`). |
 
 ### Game_Board
-| Column         | Description                                |
-|-|-|
-| Game_Board.Gameid  | Unique identifier for each game  |
-| Game_Board.Boardid | Unique identifier for the Ultimate Tic Tac Toe board  |
-| Game_Board.Position | The position on the Ultimate Tic Tac Toe board where the move was made  |
+| Column              | Description                                          |
+|---------------------|------------------------------------------------------|
+| `Game_Board.GameId` | Composite primary key linking to `Game.id`.          |
+| `Game_Board.BoardId` | Composite primary key linking to `Board.id`.        |
+
+
+## Views Description
+
+### GameBoardDetail
+| Column                 | Description                                       |
+|------------------------|---------------------------------------------------|
+| `GameBoardDetail.GameId` | Foreign key linking to `Game.id`.                |
+| `GameBoardDetail.BoardId` | Foreign key linking to `Board.id`.              |
+| `GameBoardDetail.BoardWinner` | The winner of the board (`'X'`, `'O'`, or `'-'`). |
+
+### GameDetail
+| Column                 | Description                                       |
+|------------------------|---------------------------------------------------|
+| `GameDetail.GameId`    | Foreign key linking to `Game.id`.                 |
+| `GameDetail.PlayerName` | The name of the player.                          |
+| `GameDetail.PlayerCharacter` | The character chosen by the player.         |
+| `GameDetail.AiCharacter` | Indicates whether the game involves an AI player (0 for human, 1 for AI). |
+| `GameDetail.GameMode`  | The mode of the game.                             |
+| `GameDetail.Started`   | Timestamp when the game started.                  |
+| `GameDetail.Ended`     | Timestamp when the game ended.                    |
+| `GameDetail.GameWinner` | The winner of the game (`'X'`, `'O'`, or `'-'`).  |
+| `GameDetail.GameScore` | The score achieved in the game.                   |
+
+### PlayerWinRate
+| Column                 | Description                                       |
+|------------------------|---------------------------------------------------|
+| `PlayerWinRate.PlayerId` | Foreign key linking to `Player.id`.             |
+| `PlayerWinRate.PlayerName` | The name of the player.                       |
+| `PlayerWinRate.GameMode`  | The mode of the game.                          |
+| `PlayerWinRate.TotalGamesInMode` | The total number of games played in the mode. |
+| `PlayerWinRate.WinsInMode` | The total number of wins achieved in the mode. |
+| `PlayerWinRate.WinRateInMode` | The win rate in the specific mode (percentage). |
+| `PlayerWinRate.TotalGames` | The total number of games played overall.     |
+| `PlayerWinRate.TotalWins`  | The total number of wins achieved overall.    |
+| `PlayerWinRate.OverallWinRate` | The overall win rate (percentage).        |
