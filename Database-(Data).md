@@ -219,7 +219,7 @@ erDiagram
 | `Game.id`              | Unique identifier for each game.                                           |
 | `Game.Started`         | Timestamp when the game started.                                           |
 | `Game.Ended`           | Timestamp when the game ended.                                             |
-| `Game.AiCharacter`     | Specifies whether the AI or a human is playing (0 for human, 1 for AI).    |
+| `Game.AiCharacter`     | Specifies whether the AI or a human is playing another character(0 for human, 1 for AI).    |
 | `Game.PlayerId`        | Foreign key linking to `Player.id`.                                        |
 | `Game.PlayerCharacter` | Foreign key linking to `Character.CharacterName`. The character chosen by the player for the game. |
 | `Game.GameWinner`      | The winner of the game (`'X'`, `'O'`, or `'-'`).                           |
