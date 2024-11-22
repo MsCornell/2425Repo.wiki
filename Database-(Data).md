@@ -279,3 +279,5 @@ erDiagram
 | `PlayerWinRate.TotalGames` | The total number of games played overall.     |
 | `PlayerWinRate.TotalWins`  | The total number of wins achieved overall.    |
 | `PlayerWinRate.OverallWinRate` | The overall win rate (percentage).        |
+
+## Data Sample
