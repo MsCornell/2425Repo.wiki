@@ -1,3 +1,7 @@
+# Presentation
+
+[Google doc](https://docs.google.com/presentation/d/1KCk0zzLALJhwcQffdl1xTO8tld3ZeaqlAlsw6tPnNm4/edit#slide=id.g3187d69dcbb_1_291)
+
 # Microsoft Leaderboard Project: Cornell 24-25
 
 Welcome.
