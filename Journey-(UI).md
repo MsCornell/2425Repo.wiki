@@ -89,7 +89,8 @@ We do not have these so far, but may have afterwards.
 ## Overview: Color palette
 
 Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f1faee-a8dadc-457b9d-1d3557)
-![coolors](https://github.com/user-attachments/assets/beb1854c-bdef-4678-845b-bc8388788708)
+![color palatte](https://github.com/user-attachments/assets/e737b711-f3dc-4805-9929-0d8e6f705b54)
+
 
 ## Overview: Assets
 
