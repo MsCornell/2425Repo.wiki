@@ -1,6 +1,6 @@
 In this application we are using SQL Server. 
 
-## Data Model
+## ER Diagram for Data Model
 
 This data model is a sample representing the structure of the Tic Tac Toe game. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit).
 ### Latest Data Model
@@ -47,7 +47,7 @@ erDiagram
     Game_Board ||--|| Game : "links"
     Game_Board ||--|| Board : "links"
 ```
-### Views
+### ER Diagrams for Views
 ```mermaid
 erDiagram
     GameBoardDetail {
@@ -198,65 +198,6 @@ classDiagram
     PlayerWinRate --> Player
     PlayerWinRate --> Game
 
-```
-### Old Data Model
-```mermaid
-classDiagram
-    Character <|-- Board
-    Character <|-- Game
-    Player <|-- Game
-    Game <|-- GameBoard
-    Board <|-- GameBoard
-    AuditOperation <|-- PlayerAudit
-    Board : int id
-    Board : datetime Started
-    Board : datetime Ended
-    Board: char BoardWinner
-    Board: cells 1-9
-
-    class Character{
-      char Character
-    }
-    class Game{
-        int	id
-        datetime	Started
-        datetime	Ended
-        tinyint	NextBoard
-        char	Next Player
-        char	AiCharacter
-        int	PlayerId
-        char	PlayerCharacter
-        char	GameWinner
-    }
-    class Player{
-      int id (key)
-        varchar(150)	OauthID
-        varchar(150)	Name
-        datetime	Created
-        varchar(150)	_username
-        varchar(150)	_password
-int             cumulative_score
-
-
-    }
-
-    class GameBoard {
-        int Gameid
-        int Boardid
-        tinyint Position
-    }
-
-    class PlayerAudit{
-        datetime	Date
-int	Playerid
-int	Operationid
-
-    }
-
-    class AuditOperation{
-        int id (key)
-        varchar(50) name
-    }
 ```
 ## Entity description
 
