@@ -3,6 +3,95 @@ In this application we are using SQL Server.
 ## Data Model
 
 This data model is a sample representing the structure of the Tic Tac Toe game. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit).
+
+### Class diagram for Data Model
+```mermaid
+classDiagram
+    class Player {
+        +int Id
+        +string Name
+        +datetime Created
+        -string _username
+        -string _password
+    }
+
+    class Game {
+        +int Id
+        +datetime Started
+        +datetime Ended
+        +bool AiCharacter
+        +int PlayerId
+        +string PlayerCharacter
+        +char GameWinner
+        +string GameMode
+        +int GameScore
+    }
+
+    class Board {
+        +int Id
+        +char BoardWinner
+    }
+
+    class Character {
+        +string CharacterName
+    }
+
+    class Game_Board {
+        +int GameId
+        +int BoardId
+    }
+
+    Player --> Game
+    Game --> Character
+    Game --> Board
+    Board --> Character
+    Game_Board --> Game
+    Game_Board --> Board
+```
+### Class Diagram for Views
+```mermaid
+classDiagram
+    class GameBoardDetail {
+        +int GameId
+        +int BoardId
+        +char BoardWinner
+    }
+
+    class GameDetail {
+        +int GameId
+        +string PlayerName
+        +string PlayerCharacter
+        +bool AiCharacter
+        +string GameMode
+        +datetime Started
+        +datetime Ended
+        +char GameWinner
+        +int GameScore
+    }
+
+    class PlayerWinRate {
+        +int PlayerId
+        +string PlayerName
+        +string GameMode
+        +int TotalGamesInMode
+        +int WinsInMode
+        +float WinRateInMode
+        +int TotalGames
+        +int TotalWins
+        +float OverallWinRate
+    }
+
+    GameBoardDetail --> Game
+    GameBoardDetail --> Board
+    GameBoardDetail --> Game_Board
+
+    GameDetail --> Game
+    GameDetail --> Player
+
+    PlayerWinRate --> Player
+    PlayerWinRate --> Game
+
+```
 ### ER Diagram for Data Model
 ```mermaid
 erDiagram
@@ -109,94 +198,6 @@ erDiagram
 
     PlayerWinRate ||--o{ Player : "Based On"
     PlayerWinRate ||--o{ Game : "Based On"
-
-```
-### Class diagram for Data Model
-```mermaid
-classDiagram
-    class Player {
-        +int Id
-        +string Name
-        +datetime Created
-        -string _username
-        -string _password
-    }
-
-    class Game {
-        +int Id
-        +datetime Started
-        +datetime Ended
-        +bool AiCharacter
-        +int PlayerId
-        +string PlayerCharacter
-        +char GameWinner
-        +string GameMode
-        +int GameScore
-    }
-
-    class Board {
-        +int Id
-        +char BoardWinner
-    }
-
-    class Character {
-        +string CharacterName
-    }
-
-    class Game_Board {
-        +int GameId
-        +int BoardId
-    }
-
-    Player --> Game
-    Game --> Character
-    Game --> Board
-    Board --> Character
-    Game_Board --> Game
-    Game_Board --> Board
-```
-### Class Diagram for Views
-```mermaid
-classDiagram
-    class GameBoardDetail {
-        +int GameId
-        +int BoardId
-        +char BoardWinner
-    }
-
-    class GameDetail {
-        +int GameId
-        +string PlayerName
-        +string PlayerCharacter
-        +bool AiCharacter
-        +string GameMode
-        +datetime Started
-        +datetime Ended
-        +char GameWinner
-        +int GameScore
-    }
-
-    class PlayerWinRate {
-        +int PlayerId
-        +string PlayerName
-        +string GameMode
-        +int TotalGamesInMode
-        +int WinsInMode
-        +float WinRateInMode
-        +int TotalGames
-        +int TotalWins
-        +float OverallWinRate
-    }
-
-    GameBoardDetail --> Game
-    GameBoardDetail --> Board
-    GameBoardDetail --> Game_Board
-
-    GameDetail --> Game
-    GameDetail --> Player
-
-    PlayerWinRate --> Player
-    PlayerWinRate --> Game
 
 ```
 ## Entity description
