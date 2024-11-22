@@ -1,9 +1,9 @@
 In this application we are using SQL Server. 
 
-## ER Diagram for Data Model
+## Data Model
 
 This data model is a sample representing the structure of the Tic Tac Toe game. It uses Mermaid syntax documented [here](https://mermaid.js.org/syntax/entityRelationshipDiagram.html) and edited [here](https://mermaid.live/edit).
-### Latest Data Model
+### ER Diagram for Data Model
 ```mermaid
 erDiagram
     Player {
