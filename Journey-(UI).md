@@ -85,6 +85,9 @@ flowchart LR
 
 Show things like where the navigation is, where error messages appear, if things collapse or not. 
 We do not have these so far, but may have afterwards.
+### Navigation Bar
+<img width="1508" alt="截屏2024-11-22 下午5 32 18" src="https://github.com/user-attachments/assets/3d45616f-5523-4d5b-844b-918b2959767a">
+
 
 ## Overview: Color palette
 
@@ -114,20 +117,22 @@ Please include the fonts you want to use, the thickness of the lines, whether yo
 ## Page: Reset Password
 <img width="596" alt="resetpwd" src="https://github.com/user-attachments/assets/99374018-6afc-4c2d-8921-c14271aa4839">
 
+## Page: Main Page
+<img width="1509" alt="截屏2024-11-22 下午5 38 54" src="https://github.com/user-attachments/assets/1b4a7c35-2b4e-4c80-99f2-fc59862745db">
+
 ## Page: Start Game
 
-![2 drawio](https://github.com/user-attachments/assets/ec7bac8d-bed4-43a9-a4d1-54301c51b336)
+<img width="1512" alt="截屏2024-11-22 下午5 39 30" src="https://github.com/user-attachments/assets/ac6fa395-fd6a-4dbd-92e6-7b4218501e68">
 
 ## Page: Play Game
 
-![3 drawio](https://github.com/user-attachments/assets/414c17dd-a6d0-4312-b983-d4dccdf200ee)
-<img height = "700" width="500" alt="gameui" src="https://github.com/user-attachments/assets/04dc0482-a4dc-4818-baad-e680b4849af9">
+<img width="1512" alt="截屏2024-11-22 下午5 40 18" src="https://github.com/user-attachments/assets/d87d8042-dff1-4944-9dbf-1c6a2a3c0338">
 
 
 ## Page: Leaderboard
-![1 drawio](https://github.com/user-attachments/assets/bf673cb0-e615-466d-994c-5891ae7073fb)
-
-<img width="283" alt="LEADERBOARD" src="https://github.com/user-attachments/assets/dacd65ec-e82f-4e6f-9715-1d32b33c7a3f">
+<img width="1512" alt="截屏2024-11-22 下午5 41 23" src="https://github.com/user-attachments/assets/b86de37f-cc85-44fd-81f0-53dd9b8e000c">
+<img width="1510" alt="截屏2024-11-22 下午5 41 42" src="https://github.com/user-attachments/assets/6c01d06a-4032-4228-8e60-32634c5825fc">
+<img width="1512" alt="截屏2024-11-22 下午5 41 57" src="https://github.com/user-attachments/assets/f5abf612-dd76-495d-a38c-d852b07bc84f">
 
 > Are there other pages you should include?
 
