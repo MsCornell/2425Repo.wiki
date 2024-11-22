@@ -134,6 +134,10 @@ Please include the fonts you want to use, the thickness of the lines, whether yo
 <img width="1510" alt="截屏2024-11-22 下午5 41 42" src="https://github.com/user-attachments/assets/6c01d06a-4032-4228-8e60-32634c5825fc">
 <img width="1512" alt="截屏2024-11-22 下午5 41 57" src="https://github.com/user-attachments/assets/f5abf612-dd76-495d-a38c-d852b07bc84f">
 
+## Page: Profile
+<img width="1511" alt="截屏2024-11-22 下午5 43 52" src="https://github.com/user-attachments/assets/33981c9f-4961-4673-96d5-1ffe4e44378a">
+<img width="1512" alt="截屏2024-11-22 下午5 44 01" src="https://github.com/user-attachments/assets/b568dc02-fbee-4b20-96f9-86de89064c6d">
+
 > Are there other pages you should include?
 
 Wireframes can easily be [made at draw.io](https://app.diagrams.net/?libs=general;mockups#)
