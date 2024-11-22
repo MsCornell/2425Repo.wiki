@@ -280,4 +280,29 @@ erDiagram
 | `PlayerWinRate.TotalWins`  | The total number of wins achieved overall.    |
 | `PlayerWinRate.OverallWinRate` | The overall win rate (percentage).        |
 
-## Data Sample
+## Sample Data
+
+### Player
+<img width="636" alt="截屏2024-11-22 下午6 36 40" src="https://github.com/user-attachments/assets/9e608a96-7204-41f0-a072-d96683b8be18">
+
+### Character
+<img width="151" alt="截屏2024-11-22 下午6 38 23" src="https://github.com/user-attachments/assets/65c7e67b-9ebb-4edc-9d00-a4753027ba3d">
+
+### Game
+<img width="1115" alt="截屏2024-11-22 下午6 39 21" src="https://github.com/user-attachments/assets/399b3a5f-3ea0-4118-92a6-95be16cf2796">
+
+### Game Board
+<img width="274" alt="截屏2024-11-22 下午6 39 41" src="https://github.com/user-attachments/assets/7cf20930-4872-4cf2-8735-b073288b3a38">
+
+### Board
+<img width="272" alt="截屏2024-11-22 下午6 40 03" src="https://github.com/user-attachments/assets/a41c88e2-a478-41b7-87b9-4fda65e4f6a2">
+
+### GameBoardDetail
+<img width="395" alt="截屏2024-11-22 下午6 40 27" src="https://github.com/user-attachments/assets/947b7b6f-390e-49c0-97ac-c22feae2fdcf">
+
+### GameDetail
+<img width="1114" alt="截屏2024-11-22 下午6 41 01" src="https://github.com/user-attachments/assets/81ca5833-4923-4496-b63f-3a920a6c5429">
+
+### PlayerWinRate
+<img width="1113" alt="截屏2024-11-22 下午6 41 16" src="https://github.com/user-attachments/assets/ec8bcade-af3b-48b0-9296-1e361de9f58c">
+
