@@ -3,29 +3,27 @@ This outlines the components in a simple Tic Tac Toe game. It uses Mermaid for c
 ## Overview
 
 ```mermaid
-flowchart TD
-    subgraph Backend
+flowchart LR
+    subgraph End User
+        Browser
+    end
+
+    subgraph SQL Server
         Database[(Database)]
-        API[[API]]
     end
 
-    subgraph Machine Learning
-        MLService((ML Service))
+    subgraph Static Web App
+        API[[Data API]]
+        MLService((ML API))
+        Client[Game]
     end
 
-    subgraph Frontend
-        Client[Client Application]
-    end
-
-    subgraph Back Office
-        ReportingClient[Reporting Client]
-    end
-
-    Client <-->|Data| API
-    API <--> Database
-    MLService <-->|Play| Client
-    MLService <--> Database
-    API -->|Query| ReportingClient
+    Browser <-->|HTTP| Client
+    Client <-->|HTTP<br/>JSON| API
+    Client -->|Game<br/>State| MLService
+    MLService -->|Next<br/>Move| Client
+    API -->|TSQL| Database
+    
 
 ```
 
