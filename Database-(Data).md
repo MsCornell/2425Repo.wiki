@@ -291,11 +291,11 @@ erDiagram
 ### Game
 <img width="1115" alt="截屏2024-11-22 下午6 39 21" src="https://github.com/user-attachments/assets/399b3a5f-3ea0-4118-92a6-95be16cf2796">
 
-### Game Board
-<img width="274" alt="截屏2024-11-22 下午6 39 41" src="https://github.com/user-attachments/assets/7cf20930-4872-4cf2-8735-b073288b3a38">
-
 ### Board
 <img width="272" alt="截屏2024-11-22 下午6 40 03" src="https://github.com/user-attachments/assets/a41c88e2-a478-41b7-87b9-4fda65e4f6a2">
+
+### Game_Board
+<img width="274" alt="截屏2024-11-22 下午6 39 41" src="https://github.com/user-attachments/assets/7cf20930-4872-4cf2-8735-b073288b3a38">
 
 ### GameBoardDetail
 <img width="395" alt="截屏2024-11-22 下午6 40 27" src="https://github.com/user-attachments/assets/947b7b6f-390e-49c0-97ac-c22feae2fdcf">
