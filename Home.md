@@ -11,14 +11,14 @@ Welcome.
 
 # Teammates
 
-| Name | Interest | Project<br/>Manager | Product<br/>Owner | App<br/>Lead | Data<br/>Lead | ML<br/>Lead | UI<br/>Lead Dev<br/>Lead |
-|-|-|-|-|-|-|-|-|-|
+| Name | Interest | Project<br/>Manager | Product<br/>Owner | Data<br/>Lead | ML<br/>Lead | UI<br/>Lead | Dev<br/>Lead |
+|-|-|-|-|-|-|-|-|
 | [Sasha Rabeno](mailto:ar2525@cornell.edu) | Project | Yes ||||| ||
-| [Iris/Zixuan Wang](mailto:zw655@cornell.edu) | Data ||| Yes ||| ||
-| [Lutian Wang](mailto:lw796@cornell.edu) | Data, App, ML ||||Yes||| ||
-| [Yuanze Bao](mailto:yb326@cornell.edu) | App ||||| | Yes ||
-| [Richard/Guanlin Chen](mailto:gc579@cornell.edu) | App || Yes |||| ||
-| [Mingyi Shao](mailto:ms3737@cornell.edu) | App ||||| Yes | ||
+| [Iris/Zixuan Wang](mailto:zw655@cornell.edu) | UI |||||Yes| ||
+| [Lutian Wang](mailto:lw796@cornell.edu) | Data |||Yes|||| ||
+| [Yuanze Bao](mailto:yb326@cornell.edu) | Dev |||||| Yes||
+| [Richard/Guanlin Chen](mailto:gc579@cornell.edu) | Product || Yes |||| ||
+| [Mingyi Shao](mailto:ms3737@cornell.edu) | ML ||||Yes|| ||
 
 # Normal Team Roles
 
