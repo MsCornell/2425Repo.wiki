@@ -11,7 +11,7 @@ Welcome.
 
 # Teammates
 
-| Name | Interest | Project<br/>Manager | Product<br/>Owner | App<br/>Lead | Data<br/>Lead | ML<br/>Lead | UI<br/>Lead |Test<br/>Lead |
+| Name | Interest | Project<br/>Manager | Product<br/>Owner | App<br/>Lead | Data<br/>Lead | ML<br/>Lead | UI<br/>Lead Dev<br/>Lead |
 |-|-|-|-|-|-|-|-|-|
 | [Sasha Rabeno](mailto:ar2525@cornell.edu) | Project | Yes ||||| ||
 | [Iris/Zixuan Wang](mailto:zw655@cornell.edu) | Data ||| Yes ||| ||
