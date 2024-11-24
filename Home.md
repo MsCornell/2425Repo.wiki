@@ -24,8 +24,9 @@ Welcome.
 
 |Role|Key Tasks
 |-|-
-|Product Owner| - Create User Stories <br> - Create Game Screens <br> - Create Game Play
-|Project Manager| - Create Project <br> - Create Areas <br> - Create Milestones <br> - Schedule & Lead Standup
-|Lead Engineer| - Create an Arch design <br> - Describe Technologies <br> - Decompose Tasks <br> - Break Engineering Ties
-|App Engineer(s)| - Accept Tasks <br> - Create Docs <br> - Create Tests <br> - Complete Tasks
-|Data Engineer(s)| - Create database <br> - Create diagram <br> - Create Data API <br> - Create procs
+|Product Owner| - Create User Stories <br> - Create Game Screens <br> - Define the Product
+|Project Manager| - Create Project <br> - Unblock the Team <br> - Groom the Backlog <br> - Schedule & Lead Standup
+|Dev Engineer| - Create an Arch design <br> - Define and Document the Architecture <br> - Break Engineering Ties
+|Data Engineer(s)| - Translate the Data Requirement <br> - Maintain the Database <br> - Document the Database 
+|UI Engineer(s)| - Translate Requirements <br> - Define Design Language <br> - Build Wireframes <br> - Document Colors
+|ML Engineer(s)| - Translate Requirements <br> - Develop and Maintain Infrastructure <br> - Create and Evaluate the model <br> 
