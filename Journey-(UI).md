@@ -99,6 +99,9 @@ Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f
 
 Please include the fonts you want to use, the thickness of the lines, whether you have a CSS package in mind, etc. 
 
+https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@500&display=swap
+font-family: 'Quicksand', sans-serif
+
 ## Page: Starter
 <img width="311" alt="starter" src="https://github.com/user-attachments/assets/f01d3ea4-2f6c-4dc1-a346-0b588ef1f6be">
 
