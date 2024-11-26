@@ -11,7 +11,7 @@ classDiagram
         +int Id
         +string Name
         +datetime Created
-        -string _username
+        +string Email
         -string _password
     }
 
@@ -74,11 +74,13 @@ classDiagram
         +string PlayerName
         +string GameMode
         +int TotalGamesInMode
+        +int TotalScoreInMode
         +int WinsInMode
         +float WinRateInMode
         +int TotalGames
         +int TotalWins
         +float OverallWinRate
+        +int TotalScore
     }
 
     GameBoardDetail --> Game
@@ -97,9 +99,9 @@ classDiagram
 erDiagram
     Player {
         int Id "Primary Key, Auto-increment"
-        varchar Name "Player's Name"
+        varchar Name "Unique Player's Name"
         datetime Created "Account Creation Date"
-        varchar _username "Unique Username"
+        varchar Email "Unique Email"
         varchar _password "Player's Password"
     }
 
@@ -161,17 +163,19 @@ erDiagram
         int PlayerId "Foreign Key to Player(Id)"
         varchar PlayerName "Name of the Player"
         varchar GameMode "Mode of the Game"
+        int TotalScoreInMode "Total Score Earned in Mode"
         int TotalGamesInMode "Number of Games Played in Mode"
         int WinsInMode "Number of Wins in Mode"
         float WinRateInMode "Win Rate in Mode (%)"
         int TotalGames "Total Number of Games Played"
         int TotalWins "Total Number of Wins"
         float OverallWinRate "Overall Win Rate (%)"
+        int TotalScore "Total Score"
     }
 
     Player {
         int Id "Primary Key, Auto-increment"
-        varchar Name "Player's Name"
+        varchar Name " Unique Player's Name"
     }
 
     Game {
@@ -207,9 +211,9 @@ erDiagram
 | Column           | Description                                             |
 |------------------|---------------------------------------------------------|
 | `Player.id`      | Unique identifier for each player.                      |
-| `Player.Name`    | The name of the player.                                 |
+| `Player.Name`    | The unique name of the player.                                 |
 | `Player.Created` | Timestamp when the player account was created.          |
-| `Player._username` | The unique username used by the player for login.      |
+| `Player.Email` | The unique Email used by the player for login.      |
 | `Player._password` | The password used by the player for login.             |
 
 ### Game
@@ -273,13 +277,14 @@ erDiagram
 | `PlayerWinRate.PlayerId` | Foreign key linking to `Player.id`.             |
 | `PlayerWinRate.PlayerName` | The name of the player.                       |
 | `PlayerWinRate.GameMode`  | The mode of the game.                          |
+| `PlayerWinRate.TotalScoreInMode`  | Total game score earned in the mode.        |
 | `PlayerWinRate.TotalGamesInMode` | The total number of games played in the mode. |
 | `PlayerWinRate.WinsInMode` | The total number of wins achieved in the mode. |
 | `PlayerWinRate.WinRateInMode` | The win rate in the specific mode (percentage). |
 | `PlayerWinRate.TotalGames` | The total number of games played overall.     |
 | `PlayerWinRate.TotalWins`  | The total number of wins achieved overall.    |
 | `PlayerWinRate.OverallWinRate` | The overall win rate (percentage).        |
-
+| `PlayerWinRate.TotalScore`  | Total game Score                          |
 ## Sample Data
 
 ### Player
