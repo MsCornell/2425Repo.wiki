@@ -288,7 +288,7 @@ erDiagram
 ## Sample Data
 
 ### Player
-<img width="636" alt="截屏2024-11-22 下午6 36 40" src="https://github.com/user-attachments/assets/9e608a96-7204-41f0-a072-d96683b8be18">
+<img width="634" alt="截屏2024-11-25 下午11 23 18" src="https://github.com/user-attachments/assets/f196ff26-5c76-4a4f-98a2-22d74295abb3">
 
 ### Character
 <img width="151" alt="截屏2024-11-22 下午6 38 23" src="https://github.com/user-attachments/assets/65c7e67b-9ebb-4edc-9d00-a4753027ba3d">
@@ -309,5 +309,5 @@ erDiagram
 <img width="1114" alt="截屏2024-11-22 下午6 41 01" src="https://github.com/user-attachments/assets/81ca5833-4923-4496-b63f-3a920a6c5429">
 
 ### PlayerWinRate
-<img width="1113" alt="截屏2024-11-22 下午6 41 16" src="https://github.com/user-attachments/assets/ec8bcade-af3b-48b0-9296-1e361de9f58c">
 
+<img width="1374" alt="截屏2024-11-25 下午11 23 52" src="https://github.com/user-attachments/assets/ca197ef2-0901-46d3-95be-f927411eea65">
