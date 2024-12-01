@@ -154,11 +154,11 @@ classDiagram
         Board9
     }
 
-    GameInfo --> BoardInfo : manages
-    BoardInfo --> CellInfo : contains
-    CellInfo --> CellValue : uses
-    GameInfo --> GameResult : determines
-    BoardInfo --> GameResult : determines
+    GameInfo --> BoardInfo 
+    BoardInfo --> CellInfo 
+    CellInfo --> CellValue 
+    GameInfo --> GameResult 
+    BoardInfo --> GameResult
 
 ```
 ## Authentication Flow
