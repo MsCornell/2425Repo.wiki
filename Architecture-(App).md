@@ -33,42 +33,6 @@ This diagram explains the basic layout of the code from a Class View point of vi
 
 ```mermaid
 classDiagram
-    GameBoard <|-- TicTacToeGame
-    Player <|-- HumanPlayer
-    Player <|-- AIPlayer
-
-    class GameBoard {
-      +String[][] board
-      +bool checkWin()
-      +bool isFull()
-      +void resetBoard()
-      +void displayBoard()
-    }
-
-    class TicTacToeGame {
-      +Player player1
-      +Player player2
-      +GameBoard gameBoard
-      +void startGame()
-      +void switchTurns()
-      +bool isGameOver()
-    }
-
-    class Player {
-      +String symbol
-      +makeMove()
-    }
-
-    class HumanPlayer {
-      +makeMove()
-    }
-
-    class AIPlayer {
-      +makeMove()
-    }
-```
-```mermaid
-classDiagram
     direction TB
 
     class GameInfo {
