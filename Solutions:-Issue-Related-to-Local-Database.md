@@ -1,6 +1,5 @@
 Since we updated the database schema, this guide provides two methods to update the latest schema in your local database.
 
----
 
 ## First Way
 
