@@ -1,5 +1,3 @@
-# Solutions of how to update the Local Database
-
 Since we updated the database schema, this guide provides two methods to update the latest schema in your local database.
 
 ---
