@@ -67,7 +67,100 @@ classDiagram
       +makeMove()
     }
 ```
+```mermaid
+classDiagram
+    direction TB
 
+    class GameInfo {
+        -Dictionary~BoardIndex, BoardInfo~ boards
+        -HttpClient httpClient
+        -GameResult winner
+        -Players NextPlayer
+        -BoardIndex[] NextBoards
+        +event EventHandler~GameResult~ WinnerChanged
+        +GameResult Winner
+        +void Play(BoardIndex boardIndex, CellIndex cellIndex)
+        +bool CanPlay(BoardIndex boardIndex, CellIndex cellIndex)
+        +BoardInfo GetBoard(BoardIndex boardIndex)
+        +BoardIndex[] Boards(GameResult? gameResult = null)
+        +async Task SendBoardStateToFunctionAsync(Dictionary~string, string~ boardState)
+    }
+
+    class BoardInfo {
+        -Dictionary~CellIndex, CellInfo~ cells
+        -HttpClient http
+        -GameResult winner
+        +event EventHandler~GameResult~ WinnerChanged
+        +GameResult Winner
+        +void Play(CellIndex cellIndex, Players player)
+        +bool CanPlay(CellIndex cellIndex)
+        +CellInfo GetCell(CellIndex cellIndex)
+    }
+
+    class CellInfo {
+        +CellValue Value
+        +string ImageName
+        +event EventHandler ValueChanged
+    }
+
+    class GameResult {
+        <<enumeration>>
+        X
+        O
+        Cat
+        InProgress
+        Unknown
+        XWins
+        OWins
+    }
+
+    class CellValue {
+        <<enumeration>>
+        Blank
+        X
+        O
+    }
+
+    class Players {
+        <<enumeration>>
+        X
+        O
+        Cat
+    }
+
+    class CellIndex {
+        <<enumeration>>
+        Cell1
+        Cell2
+        Cell3
+        Cell4
+        Cell5
+        Cell6
+        Cell7
+        Cell8
+        Cell9
+    }
+
+    class BoardIndex {
+        <<enumeration>>
+        Board1
+        Board2
+        Board3
+        Board4
+        Board5
+        Board6
+        Board7
+        Board8
+        Board9
+    }
+
+    GameInfo --> BoardInfo : manages
+    BoardInfo --> CellInfo : contains
+    CellInfo --> CellValue : uses
+    GameInfo --> GameResult : determines
+    BoardInfo --> GameResult : determines
+
+```
 ## Authentication Flow
 
 This shows the basic authentication flow when a user attempts to log in. 
