@@ -1,6 +1,6 @@
 # Solutions of how to update the Local Database
 
-This guide provides two methods to update the latest schema in your local database.
+Since we updated the database schema, this guide provides two methods to update the latest schema in your local database.
 
 ---
 
