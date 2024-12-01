@@ -125,6 +125,26 @@ classDiagram
     BoardInfo --> GameResult
 
 ```
+## Game Logic
+```mermaid
+flowchart TD
+    A["Start Game"] --> B["NextPlayer's Turn"]
+    B --> C["Play(boardIndex, cellIndex)"]
+    C --> D{"CanPlay(boardIndex, cellIndex)?"}
+    D -->|No| E["Throw Exception: Invalid Move"] --> B
+    D -->|Yes| F["Update Cell State in BoardInfo.Play()"]
+    F --> G["Check Current Board Winner via BoardInfo.CalculateWinner()"]
+    G --> H{"Board Winner Determined?"}
+    H -->|Yes| I["Update Overall Winner via GameInfo.CalculateOverallWinner()"]
+    H -->|No| J["Continue Current Board"]
+    I --> K{"Overall Winner Determined?"}
+    K -->|Yes| L["Declare Winner and Navigate to End Page"]
+    K -->|No| M["Set NextBoards via Boards(GameResult.InProgress)"]
+    M --> N["Switch Player via NextPlayer"]
+    N --> O{"Are All Boards Completed?"}
+    O -->|Yes| L
+    O -->|No| B
+```
 ## Authentication Flow
 
 This shows the basic authentication flow when a user attempts to log in. 
