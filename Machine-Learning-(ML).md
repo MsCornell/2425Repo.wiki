@@ -35,9 +35,9 @@ sequenceDiagram
 
 Request body: { "board_state": <string, length: 9>, "next_player": "O", "difficulty_level": <string>} 
 
-For "board_state": <string, length: 9>, each character in the string is either X, O, or _ for empty. 
+For "board_state" <string, length: 9>, each character in the string is either X, O, or _ for empty. 
 
-For "difficulty level": <string>: "easy", "medium", "hard".
+For "difficulty level" <string>: "easy", "medium", "hard".
 
 Response body: { "next_move": <integer> } // ordinal cell: 1 through 9
 
