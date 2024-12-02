@@ -31,6 +31,11 @@ sequenceDiagram
     Client->>Client: Display opponent's move
 ```
 
+## Machine Learning Endpoint
+
+Request body: { "board_state": <string, length: 9>, "next_player": "O"} // X, O, or _ for empty. 
+Response body: { "next_move": <integer> } // ordinal cell: 1 through 9
+
 ## Possible Models
 
 ### Monte Carlo Tree Search (MCTS)
