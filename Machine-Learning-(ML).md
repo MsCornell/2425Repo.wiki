@@ -34,9 +34,15 @@ sequenceDiagram
 ## Machine Learning Endpoint
 
 Request body: { "board_state": <string, length: 9>, "next_player": "O"} // X, O, or _ for empty. 
+
 Response body: { "next_move": <integer> } // ordinal cell: 1 through 9
 
-## Possible Models
+## Final Algorithm - Minimax
+
+In Minimax, the two players are maximizer and minimizer, respectively. In our case, the maximizer is the AI player and minimizer is the human player. The maximizer tries to get the highest score possible while the minimizer tries to do the opposite and get the lowest score possible.
+Every board state has a value associated with it. The goal of the algorithm is to return the move that leads to the highest value for the maximizer. The Minimax algorithm is easy to implement and requires less overhead. 
+
+## Possible Models To Consider
 
 ### Monte Carlo Tree Search (MCTS)
 
