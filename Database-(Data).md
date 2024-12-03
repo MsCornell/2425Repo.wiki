@@ -311,3 +311,6 @@ erDiagram
 ### PlayerWinRate
 
 <img width="1374" alt="截屏2024-11-25 下午11 23 52" src="https://github.com/user-attachments/assets/ca197ef2-0901-46d3-95be-f927411eea65">
+
+## Data API
+<img width="1267" alt="截屏2024-12-03 下午3 52 30" src="https://github.com/user-attachments/assets/1032be07-4cd5-41dd-be85-17d66a28dd1e">
