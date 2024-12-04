@@ -4,47 +4,6 @@ A simple user flow.
 
 ```mermaid
 ---
-title: Overview
----
-flowchart LR
-    start([Start]) --> Q{New User?}
-    Q -->|Yes| SU_Q1{Sign Up Method}
-    Q -->|No| EU_Q1{Remember Password?}
-
-    SU_Q1 -->|Username, Email, Password| SU_Q2{Sign Up Success?}
-    SU_Q2 -->|Yes| LogInProcessStart
-    SU_Q2 -->|No| SU_Q1
-
-    EU_Q1 -->|Yes| Home
-    EU_Q1 -->|No| ResetPasswordStart
-
-    ResetPasswordStart --> RbyE[Reset by Email]
-    RbyE --> ENP[Enter New Password]
-    ENP --> LogInProcessStart
-
-    LogInProcessStart --> LI_LogIn[Log In]
-    LI_LogIn --> LI_Q{Log In Success?}
-    LI_Q -->|Yes| Home
-    LI_Q -->|No| LI_LogIn
-
-    Home --> SGM_Q1{Select Game Mode}
-    SGM_Q1 -->|Play with Human| GameFlowStart
-    SGM_Q1 -->|Play with AI| SGM_Q2{Difficulty?}
-    SGM_Q2 -->|Easy| GameFlowStart
-    SGM_Q2 -->|Medium| GameFlowStart
-    SGM_Q2 -->|Hard| GameFlowStart
-
-    GameFlowStart --> SetupGame[Setup Game]
-    SetupGame --> PlayGame[Play]
-    PlayGame --> GF_Q1{Play Again?}
-    GF_Q1 -->|Yes| SetupGame
-    GF_Q1 -->|No| Leaderboard
-    Leaderboard --> End([End])
-
-
-
-```mermaid
----
 title: Create User
 ---
 flowchart LR
