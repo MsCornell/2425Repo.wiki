@@ -9,66 +9,45 @@ title: Overview
 flowchart LR
     %% Main Flow
     start([Start]) --> Q{New User?}
-    Q -->|Yes| SignUpProcessStart
-    Q -->|No| ExistingUserProcessStart
+    Q -->|Yes| SU_Q1{Sign Up Method}
+    Q -->|No| EU_Q1{Remember Password?}
 
     %% Sign Up Process
-    subgraph "Sign Up Process"
-        direction LR
-        SignUpProcessStart --> SU_Q1{Sign Up Method}
-        SU_Q1 -->|Username, Email, Password| SU_Q2{Success?}
-        SU_Q2 -->|Yes| SU_End([Sign Up Complete])
-        SU_Q2 -->|No| SU_Q1
-    end
-    SU_End --> LogInProcessStart
+    SU_Q1 -->|Username, Email, Password| SU_Q2{Sign Up Success?}
+    SU_Q2 -->|Yes| LogInProcessStart
+    SU_Q2 -->|No| SU_Q1
 
     %% Existing User Process
-    subgraph "Existing User Process"
-        direction LR
-        ExistingUserProcessStart --> EU_Q1{Remember Password?}
-        EU_Q1 -->|Yes| Home
-        EU_Q1 -->|No| LogInProcessStart
-    end
+    EU_Q1 -->|Yes| Home
+    EU_Q1 -->|No| ResetPasswordStart
+
+    %% Reset Password Process
+    ResetPasswordStart --> RbyE[Reset by Email]
+    RbyE --> ENP[Enter New Password]
+    ENP --> LogInProcessStart
 
     %% Log In Process
-    subgraph "Log In Process"
-        direction LR
-        LogInProcessStart --> LI_LogIn[Log In]
-        LI_LogIn --> LI_Q{Success?}
-        LI_Q -->|Yes| Home
-        LI_Q -->|No| LI_LogIn
-    end
+    LogInProcessStart --> LI_LogIn[Log In]
+    LI_LogIn --> LI_Q{Log In Success?}
+    LI_Q -->|Yes| Home
+    LI_Q -->|No| LI_LogIn
 
-    Home --> ProceedToGame
-
-    ProceedToGame --> SelectGameModeStart
-
-    %% Select Game Mode
-    subgraph "Select Game Mode"
-        direction LR
-        SelectGameModeStart --> SGM_Q1{Game Mode}
-        SGM_Q1 -->|Play with Human| PlayHumanGame
-        SGM_Q1 -->|Play with AI| SGM_Q2{Difficulty?}
-        SGM_Q2 -->|Easy| PlayEasyAI
-        SGM_Q2 -->|Medium| PlayMediumAI
-        SGM_Q2 -->|Hard| PlayHardAI
-    end
-
-    PlayHumanGame --> GameFlowStart
-    PlayEasyAI --> GameFlowStart
-    PlayMediumAI --> GameFlowStart
-    PlayHardAI --> GameFlowStart
+    %% Game Selection
+    Home --> SGM_Q1{Select Game Mode}
+    SGM_Q1 -->|Play with Human| GameFlowStart
+    SGM_Q1 -->|Play with AI| SGM_Q2{Difficulty?}
+    SGM_Q2 -->|Easy| GameFlowStart
+    SGM_Q2 -->|Medium| GameFlowStart
+    SGM_Q2 -->|Hard| GameFlowStart
 
     %% Game Flow
-    subgraph "Game Flow"
-        direction LR
-        GameFlowStart --> SetupGame[Setup Game]
-        SetupGame --> PlayGame[Play]
-        PlayGame --> GF_Q1{Play Again?}
-        GF_Q1 -->|Yes| SetupGame
-        GF_Q1 -->|No| Leaderboard
-        Leaderboard --> GameFlowEnd([End Game])
-    end
+    GameFlowStart --> SetupGame[Setup Game]
+    SetupGame --> PlayGame[Play]
+    PlayGame --> GF_Q1{Play Again?}
+    GF_Q1 -->|Yes| SetupGame
+    GF_Q1 -->|No| Leaderboard
+    Leaderboard --> End([End])
+
 
 
 ```mermaid
