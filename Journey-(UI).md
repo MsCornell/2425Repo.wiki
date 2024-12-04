@@ -7,32 +7,26 @@ A simple user flow.
 title: Overview
 ---
 flowchart LR
-    %% Main Flow
     start([Start]) --> Q{New User?}
     Q -->|Yes| SU_Q1{Sign Up Method}
     Q -->|No| EU_Q1{Remember Password?}
 
-    %% Sign Up Process
     SU_Q1 -->|Username, Email, Password| SU_Q2{Sign Up Success?}
     SU_Q2 -->|Yes| LogInProcessStart
     SU_Q2 -->|No| SU_Q1
 
-    %% Existing User Process
     EU_Q1 -->|Yes| Home
     EU_Q1 -->|No| ResetPasswordStart
 
-    %% Reset Password Process
     ResetPasswordStart --> RbyE[Reset by Email]
     RbyE --> ENP[Enter New Password]
     ENP --> LogInProcessStart
 
-    %% Log In Process
     LogInProcessStart --> LI_LogIn[Log In]
     LI_LogIn --> LI_Q{Log In Success?}
     LI_Q -->|Yes| Home
     LI_Q -->|No| LI_LogIn
 
-    %% Game Selection
     Home --> SGM_Q1{Select Game Mode}
     SGM_Q1 -->|Play with Human| GameFlowStart
     SGM_Q1 -->|Play with AI| SGM_Q2{Difficulty?}
@@ -40,7 +34,6 @@ flowchart LR
     SGM_Q2 -->|Medium| GameFlowStart
     SGM_Q2 -->|Hard| GameFlowStart
 
-    %% Game Flow
     GameFlowStart --> SetupGame[Setup Game]
     SetupGame --> PlayGame[Play]
     PlayGame --> GF_Q1{Play Again?}
