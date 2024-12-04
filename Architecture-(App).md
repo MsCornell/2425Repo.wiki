@@ -168,3 +168,30 @@ sequenceDiagram
            end
     end
 ```
+```mermaid
+sequenceDiagram
+    participant User
+    participant LoginPage
+    participant PlayerRepository
+    participant PlayerStateService
+
+    User->>+LoginPage: Attempt Login
+    critical Login Process
+        LoginPage->>LoginPage: Validate Input Fields
+        alt Input is Valid
+            LoginPage->>+PlayerRepository: GetAsync(Email, Password)
+            PlayerRepository-->>LoginPage: Return Player / Null
+            alt Player Found
+                LoginPage->>+PlayerStateService: Set CurrentPlayer
+                PlayerStateService-->>LoginPage: Player State Updated
+                LoginPage-->>User: Grant Access (Navigate to Home)
+            else Player Not Found
+                LoginPage-->>User: Show Invalid Credentials
+            end
+        else Input is Invalid
+            LoginPage-->>User: Show Alert: Invalid Input
+        end
+    end
+    User->>LoginPage: Navigate to Reset, Terms, or LoginBox
+
+```
