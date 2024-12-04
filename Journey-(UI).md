@@ -11,8 +11,7 @@ flowchart LR
     start([Start]) --> Q1{What would you like to do?}
     Q1 -->|Log In| LogIn[Log In]
     Q1 -->|Create an Account| SignUp[Sign Up]
-    Q1 -->|Later| ReturnStart[Return to Start Page]
-
+    Q1 -->|Later| ReturnStart
     %% Log In Flow
     LogIn --> Q2{Login Success?}
     Q2 -->|Yes| Home[Home]
