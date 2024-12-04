@@ -13,9 +13,9 @@ flowchart LR
     Q -->|No| ExistingUserProcessStart
 
     %% Sign Up Process
-    subgraph SignUpProcess [Sign Up Process]
+    subgraph "Sign Up Process"
         direction LR
-        SignUpProcessStart([Start]) --> SU_Q1{Sign Up Method}
+        SignUpProcessStart --> SU_Q1{Sign Up Method}
         SU_Q1 -->|Username, Email, Password| SU_Q2{Success?}
         SU_Q2 -->|Yes| SU_End([Sign Up Complete])
         SU_Q2 -->|No| SU_Q1
@@ -23,17 +23,17 @@ flowchart LR
     SU_End --> LogInProcessStart
 
     %% Existing User Process
-    subgraph ExistingUserProcess [Existing User Process]
+    subgraph "Existing User Process"
         direction LR
-        ExistingUserProcessStart([Start]) --> EU_Q1{Remember Password?}
+        ExistingUserProcessStart --> EU_Q1{Remember Password?}
         EU_Q1 -->|Yes| Home
         EU_Q1 -->|No| LogInProcessStart
     end
 
     %% Log In Process
-    subgraph LogInProcess [Log In Process]
+    subgraph "Log In Process"
         direction LR
-        LogInProcessStart([Start]) --> LI_LogIn[Log In]
+        LogInProcessStart --> LI_LogIn[Log In]
         LI_LogIn --> LI_Q{Success?}
         LI_Q -->|Yes| Home
         LI_Q -->|No| LI_LogIn
@@ -44,9 +44,9 @@ flowchart LR
     ProceedToGame --> SelectGameModeStart
 
     %% Select Game Mode
-    subgraph SelectGameMode [Select Game Mode]
+    subgraph "Select Game Mode"
         direction LR
-        SelectGameModeStart([Start]) --> SGM_Q1{Game Mode}
+        SelectGameModeStart --> SGM_Q1{Game Mode}
         SGM_Q1 -->|Play with Human| PlayHumanGame
         SGM_Q1 -->|Play with AI| SGM_Q2{Difficulty?}
         SGM_Q2 -->|Easy| PlayEasyAI
@@ -60,9 +60,9 @@ flowchart LR
     PlayHardAI --> GameFlowStart
 
     %% Game Flow
-    subgraph GameFlow [Game Flow]
+    subgraph "Game Flow"
         direction LR
-        GameFlowStart([Start]) --> SetupGame[Setup Game]
+        GameFlowStart --> SetupGame[Setup Game]
         SetupGame --> PlayGame[Play]
         PlayGame --> GF_Q1{Play Again?}
         GF_Q1 -->|Yes| SetupGame
