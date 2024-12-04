@@ -173,6 +173,8 @@ sequenceDiagram
     participant User
     participant LoginPage
     participant PlayerRepository
+    participant DataAPI
+    participant Database
     participant PlayerStateService
 
     User->>+LoginPage: Attempt Login
@@ -180,12 +182,17 @@ sequenceDiagram
         LoginPage->>LoginPage: Validate Input Fields
         alt Input is Valid
             LoginPage->>+PlayerRepository: GetAsync(Email, Password)
-            PlayerRepository-->>LoginPage: Return Player / Null
+            PlayerRepository->>+DataAPI: Call Data API (Email, Password)
+            DataAPI->>+Database: Query User Record
+            Database-->>-DataAPI: Return User Data / Null
+            DataAPI-->>-PlayerRepository: Return User Data / Null
             alt Player Found
+                PlayerRepository-->>LoginPage: Return Player
                 LoginPage->>+PlayerStateService: Set CurrentPlayer
                 PlayerStateService-->>LoginPage: Player State Updated
                 LoginPage-->>User: Grant Access (Navigate to Home)
             else Player Not Found
+                PlayerRepository-->>LoginPage: Return Null
                 LoginPage-->>User: Show Invalid Credentials
             end
         else Input is Invalid
