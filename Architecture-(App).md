@@ -125,7 +125,7 @@ classDiagram
     BoardInfo --> GameResult
 
 ```
-## Game Logic
+## Local Model Game Logic
 ```mermaid
 flowchart TD
     A["Start Game"] --> B["NextPlayer's Turn"]
