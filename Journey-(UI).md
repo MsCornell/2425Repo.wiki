@@ -8,15 +8,18 @@ title: Overview
 ---
 flowchart LR
     %% Start Point
-    start([Start]) --> Q1{New User?}
+    start([Start]) --> Q1{What would you like to do?}
+    Q1 -->|Log In| LogIn[Log In]
+    Q1 -->|Create an Account| SignUp[Sign Up]
+    Q1 -->|Later| ReturnStart[Return to Start Page]
 
-    %% Login & Signup Flow
-    Q1 -->|Yes| SignUp[Sign Up]
-    Q1 -->|No| LogIn[Log In]
-    SignUp --> LogIn
+    %% Log In Flow
     LogIn --> Q2{Login Success?}
     Q2 -->|Yes| Home[Home]
     Q2 -->|No| LogIn
+
+    %% Sign Up Flow
+    SignUp --> LogIn
 
     %% Home Navigation
     Home --> PlayGame[Play Game]
@@ -68,13 +71,13 @@ flowchart LR
     ProfileUpdated -->|No| EditProfile
 
     %% Return Points
+    ReturnStart --> start
     ReturnHome1 --> Home
     ReturnHome2 --> Home
     ReturnHome3 --> Home
 
     %% End Point
     Home --> stop([Stop])
-
 ```
 
 ```mermaid
