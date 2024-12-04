@@ -4,6 +4,53 @@ A simple user flow.
 
 ```mermaid
 ---
+title: Overview
+---
+flowchart LR
+    %% Start Point
+    start([Start]) --> Q1{New User?}
+
+    %% Login & Signup Flow
+    Q1 -->|Yes| SignUp[Sign Up]
+    Q1 -->|No| LogIn[Log In]
+    SignUp --> LogIn
+    LogIn --> Q2{Login Success?}
+    Q2 -->|Yes| Home[Home]
+    Q2 -->|No| LogIn
+
+    %% Home Navigation
+    Home --> PlayGame[Play Game]
+    Home --> Leaderboard[Leaderboard]
+    Home --> Profile[Profile]
+
+    %% Play Game Flow
+    PlayGame --> GameSetup[Setup Game]
+    GameSetup --> PlaySession[Play]
+    PlaySession --> Q3{Play Again?}
+    Q3 -->|Yes| GameSetup
+    Q3 -->|No| ReturnHome1[Back to Home]
+
+    %% Leaderboard Flow
+    Leaderboard --> ReturnHome2[Back to Home]
+
+    %% Profile Flow
+    Profile --> ViewProfile[View Profile Details]
+    Profile --> EditProfile[Edit Profile]
+    EditProfile --> ProfileUpdated{Profile Updated?}
+    ProfileUpdated -->|Yes| ReturnHome3[Back to Home]
+    ProfileUpdated -->|No| EditProfile
+
+    %% Return Points
+    ReturnHome1 --> Home
+    ReturnHome2 --> Home
+    ReturnHome3 --> Home
+
+    %% End Point
+    Home --> stop([Stop])
+
+
+```mermaid
+---
 title: Create User
 ---
 flowchart LR
