@@ -15,9 +15,22 @@ flowchart LR
 
     %% Login & Signup Flow
     SignUp --> LogIn
-    LogIn --> Q2{Login Success?}
-    Q2 -->|Yes| Home[Home]
-    Q2 -->|No| Q1
+    LogIn --> Q2{Remember Me?}
+    Q2 -->|Yes| Q3{Login Success?}
+    Q2 -->|No| EnterCredentials[Enter Credentials]
+    EnterCredentials --> Q3
+    Q3 -->|Yes| Home[Home]
+    Q3 -->|No| ResetOption[Reset Password?]
+
+    ResetOption -->|Yes| ResetPasswordFlow
+    ResetOption -->|No| LogIn
+
+    %% Reset Password Flow
+    subgraph ResetPasswordFlow [Reset Password Flow]
+        ResetStart([Reset Password]) --> RbyEmail[Reset by Email]
+        RbyEmail --> EnterNewPassword[Enter New Password]
+        EnterNewPassword --> LogIn
+    end
 
     %% Home Navigation
     Home --> PlayGame[Play Game]
@@ -25,16 +38,16 @@ flowchart LR
     Home --> Profile[Profile]
 
     %% Play Game Flow
-    PlayGame --> Q3{Game Mode?}
-    Q3 -->|Single Player| SinglePlayer[Single Player]
-    Q3 -->|Local Multiplayer| LocalMultiplayer[Local Multiplayer]
-    Q3 -->|Online Multiplayer| OnlineMultiplayer[Online Multiplayer]
+    PlayGame --> Q4{Game Mode?}
+    Q4 -->|Single Player| SinglePlayer[Single Player]
+    Q4 -->|Local Multiplayer| LocalMultiplayer[Local Multiplayer]
+    Q4 -->|Online Multiplayer| OnlineMultiplayer[Online Multiplayer]
 
     %% Single Player Mode
-    SinglePlayer --> Q4{AI Difficulty?}
-    Q4 -->|Easy| EasyAI[Play with Easy AI]
-    Q4 -->|Medium| MediumAI[Play with Medium AI]
-    Q4 -->|Hard| HardAI[Play with Hard AI]
+    SinglePlayer --> Q5{AI Difficulty?}
+    Q5 -->|Easy| EasyAI[Play with Easy AI]
+    Q5 -->|Medium| MediumAI[Play with Medium AI]
+    Q5 -->|Hard| HardAI[Play with Hard AI]
     EasyAI --> GameEnd[Game End]
     MediumAI --> GameEnd
     HardAI --> GameEnd
@@ -48,15 +61,15 @@ flowchart LR
     Matchmaking --> StartOnlineGame[Start Online Multiplayer Game]
     StartOnlineGame --> GameEnd
 
-    GameEnd --> Q5{Play Again?}
-    Q5 -->|Yes| PlayGame
-    Q5 -->|No| ReturnHome1[Back to Home]
+    GameEnd --> Q6{Play Again?}
+    Q6 -->|Yes| PlayGame
+    Q6 -->|No| ReturnHome1[Back to Home]
 
     %% Leaderboard Flow
-    Leaderboard --> Q6{View Ranking for?}
-    Q6 -->|Single Player| SPLeaderboard[Single Player Leaderboard]
-    Q6 -->|Local Multiplayer| LMLeaderboard[Local Multiplayer Leaderboard]
-    Q6 -->|Online Multiplayer| OMLeaderboard[Online Multiplayer Leaderboard]
+    Leaderboard --> Q7{View Ranking for?}
+    Q7 -->|Single Player| SPLeaderboard[Single Player Leaderboard]
+    Q7 -->|Local Multiplayer| LMLeaderboard[Local Multiplayer Leaderboard]
+    Q7 -->|Online Multiplayer| OMLeaderboard[Online Multiplayer Leaderboard]
     SPLeaderboard --> ReturnHome2[Back to Home]
     LMLeaderboard --> ReturnHome2
     OMLeaderboard --> ReturnHome2
@@ -75,7 +88,6 @@ flowchart LR
 
     %% End Point
     Home --> stop([Stop])
-
 ```
 
 ```mermaid
