@@ -24,14 +24,41 @@ flowchart LR
     Home --> Profile[Profile]
 
     %% Play Game Flow
-    PlayGame --> GameSetup[Setup Game]
-    GameSetup --> PlaySession[Play]
-    PlaySession --> Q3{Play Again?}
-    Q3 -->|Yes| GameSetup
-    Q3 -->|No| ReturnHome1[Back to Home]
+    PlayGame --> Q3{Game Mode?}
+    Q3 -->|Single Player| SinglePlayer[Single Player]
+    Q3 -->|Local Multiplayer| LocalMultiplayer[Local Multiplayer]
+    Q3 -->|Online Multiplayer| OnlineMultiplayer[Online Multiplayer]
+
+    %% Single Player Mode
+    SinglePlayer --> Q4{AI Difficulty?}
+    Q4 -->|Easy| EasyAI[Play with Easy AI]
+    Q4 -->|Medium| MediumAI[Play with Medium AI]
+    Q4 -->|Hard| HardAI[Play with Hard AI]
+    EasyAI --> GameEnd[Game End]
+    MediumAI --> GameEnd
+    HardAI --> GameEnd
+
+    %% Local Multiplayer Mode
+    LocalMultiplayer --> StartLocalGame[Start Local Multiplayer Game]
+    StartLocalGame --> GameEnd
+
+    %% Online Multiplayer Mode
+    OnlineMultiplayer --> Matchmaking[Matchmaking]
+    Matchmaking --> StartOnlineGame[Start Online Multiplayer Game]
+    StartOnlineGame --> GameEnd
+
+    GameEnd --> Q5{Play Again?}
+    Q5 -->|Yes| PlayGame
+    Q5 -->|No| ReturnHome1[Back to Home]
 
     %% Leaderboard Flow
-    Leaderboard --> ReturnHome2[Back to Home]
+    Leaderboard --> Q6{View Ranking for?}
+    Q6 -->|Single Player| SPLeaderboard[Single Player Leaderboard]
+    Q6 -->|Local Multiplayer| LMLeaderboard[Local Multiplayer Leaderboard]
+    Q6 -->|Online Multiplayer| OMLeaderboard[Online Multiplayer Leaderboard]
+    SPLeaderboard --> ReturnHome2[Back to Home]
+    LMLeaderboard --> ReturnHome2
+    OMLeaderboard --> ReturnHome2
 
     %% Profile Flow
     Profile --> ViewProfile[View Profile Details]
@@ -47,6 +74,7 @@ flowchart LR
 
     %% End Point
     Home --> stop([Stop])
+
 ```
 
 ```mermaid
