@@ -41,6 +41,13 @@ For "difficulty level" <string>: "easy", "medium", "hard".
 
 Response body: { "next_move": <integer> } // ordinal cell: 1 through 9
 
+## Difficulty Level of the Game
+
+There are three difficulty levels provided by the machine learning model: easy, medium, and hard.
+- **Easy**: The ML model returns a random move.
+- **Medium**: The ML model returns a random move (50% chance) or the optimal move suggested by the algorithm (50% chance).
+- **Hard**: The ML model returns the optimal move suggested by the algorithm.
+
 ## Final Algorithm - Minimax
 
 In Minimax, the two players are maximizer and minimizer, respectively. In our case, the maximizer is the AI player and minimizer is the human player. The maximizer tries to get the highest score possible while the minimizer tries to do the opposite and get the lowest score possible.
