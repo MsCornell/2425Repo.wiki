@@ -33,13 +33,13 @@ sequenceDiagram
 
 ## Machine Learning Endpoint
 
-Request body: { "board_state": <string, length: 9>, "difficulty_level": <string>} 
+Request body: { "board_state": <string, length: 9>, "difficulty_level": \<string\>} 
 
-For "board_state" <string, length: 9>, each character in the string is either X, O, or _ for empty. 
+**"board_state" <string, length: 9>**: For the small board, each character in the string is either X, O, or _ for empty; For the large board, each character in the string is either X, O, _ for empty, or C for a tie.
 
-For "difficulty level" <string>: "easy", "medium", "hard".
+**"difficulty level" \<string\>**: "easy", "medium", or "hard".
 
-Response body: { "next_move": <integer> } // ordinal cell: 1 through 9
+Response body: { "next_move": \<integer\, 1-9> }.
 
 ## Difficulty Level of the Game
 
