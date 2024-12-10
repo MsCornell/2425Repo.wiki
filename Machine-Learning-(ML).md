@@ -7,7 +7,7 @@ During gameplay, when a player makes a move, the ML service is called to determi
 ### Workflow Overview
 
 1. **Player Makes a Move**: The player submits their move by interacting with the game board on the client application.
-2. **Board State Sent to ML Service**: The current state of the game board (positions of "X" and "O") is sent to the remote ML service for analysis.
+2. **Board State Sent to ML Service**: The current state of the game board (positions of "X" and "O") is sent to the Azure Functions host for analysis.
 3. **ML Service Processes the Request**: The ML service, hosted on Azure Functions, processes the current board state and predicts the most strategic move for the opponent.
 4. **Response Sent Back to Client**: The predicted move is sent back to the client application.
 5. **Opponent Move Displayed**: The client updates the game board with the opponent’s move, and the game continues.
