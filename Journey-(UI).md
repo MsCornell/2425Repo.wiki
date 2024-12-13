@@ -124,7 +124,7 @@ flowchart LR
     start([Start]) --> Q1{Sign Up Method}
     Q2{Success?}
     stop([Stop])
-    Q1 -->|Sign Up by Username, Email and Password| Q2
+    Q1 -->|Input Username, Email and Password| Q2
     Q2 --> |Yes| stop
     Q2 --> |No| Q1
 ```
