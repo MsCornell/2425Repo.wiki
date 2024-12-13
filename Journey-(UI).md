@@ -206,14 +206,16 @@ We do not have these so far, but may have afterwards.
 
 ### Create an account
 
-![Signup](https://github.com/user-attachments/assets/5172f7f7-1ea5-4316-804d-314787c87d36)
-![Email](https://github.com/user-attachments/assets/cd9f964a-150e-4464-a08c-80dde3b2c16b)
+![Signup1](https://github.com/user-attachments/assets/4188dcc8-29fe-4931-ab9b-e8d1b8d383ce)
+![Signup2](https://github.com/user-attachments/assets/94bfef6e-2701-49df-86b7-49bde3e3543c)
+
 
 ### User Login
 
-![Login](https://github.com/user-attachments/assets/1c66158a-e127-403a-9d12-fb50804ab638)
+![Login](https://github.com/user-attachments/assets/88ac4cc1-45ed-4eee-b0a7-66f74710f303)
 
 ### Reset Password
+![Reset](https://github.com/user-attachments/assets/24a99d74-05ee-4240-9097-ea451c053054)
 
 
 ## Page: Home
