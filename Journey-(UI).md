@@ -169,11 +169,10 @@ flowchart LR
     HardGame --> stop([Stop])
 ```
 
-## Overview: Parts of the UI
+## Overview: Design tools
 
-Show things like where the navigation is, where error messages appear, if things collapse or not. 
-We do not have these so far, but may have afterwards.
-### Navigation Bar
+We used Figma and paper prototype as our primary design tools. Canva is used to create unique icons and logos for our product.
+![Color Font](https://github.com/user-attachments/assets/647c71c0-718d-4068-9c9e-9f5e5a77aa3d)
 <img width="1508" alt="截屏2024-11-22 下午5 32 18" src="https://github.com/user-attachments/assets/3d45616f-5523-4d5b-844b-918b2959767a">
 
 
@@ -188,6 +187,13 @@ Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f
 Please include the fonts you want to use, the thickness of the lines, whether you have a CSS package in mind, etc. 
 
 Font-family: 'Quicksand', sans-serif (https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@500&display=swap)
+
+## Overview: UI Component
+
+Show things like where the navigation is, where error messages appear, if things collapse or not. 
+We do not have these so far, but may have afterwards.
+### Navigation Bar
+<img width="1508" alt="截屏2024-11-22 下午5 32 18" src="https://github.com/user-attachments/assets/3d45616f-5523-4d5b-844b-918b2959767a">
 
 ## Page: Starter
 <img width="311" alt="starter" src="https://github.com/user-attachments/assets/f01d3ea4-2f6c-4dc1-a346-0b588ef1f6be">
