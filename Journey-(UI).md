@@ -217,10 +217,12 @@ We do not have these so far, but may have afterwards.
 
 
 ## Page: Home
+![Home](https://github.com/user-attachments/assets/8474be4a-7006-40d6-94dc-6cb42ce94840)
 ![home](https://github.com/user-attachments/assets/09deffb4-1be6-4069-a96c-d2af0132feb7)
 
 
 ## Page: Start Game
+![StartGame](https://github.com/user-attachments/assets/d683bce3-7cf1-4f6c-a7c2-87fd22bf12d7)
 ![game](https://github.com/user-attachments/assets/b53d4d0e-6024-4cae-90d3-ed775019018c)
 
 
@@ -231,10 +233,13 @@ We do not have these so far, but may have afterwards.
 
 
 ## Page: Leaderboard
+![Leaderboard](https://github.com/user-attachments/assets/1e429e91-3b15-41cf-846f-6a428f3d9b44)
 ![leaderboard](https://github.com/user-attachments/assets/0f439ce7-2d28-4aa2-a005-0b935181c5d6)
 
 
 ## Page: Profile
+![Profile1](https://github.com/user-attachments/assets/5c571141-3f83-49b1-a82a-2a15bac372eb)
+![Profile2](https://github.com/user-attachments/assets/2a4df8d1-b609-43d8-a66e-6da4825485c6)
 ![profile](https://github.com/user-attachments/assets/b240f026-9c3e-47ad-ab7d-fd567978980a)
 
 
