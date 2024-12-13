@@ -172,9 +172,7 @@ flowchart LR
 ## Overview: Design tools
 
 We used Figma and paper prototype as our primary design tools. Canva is used to create unique icons and logos for our product.
-![Color Font](https://github.com/user-attachments/assets/647c71c0-718d-4068-9c9e-9f5e5a77aa3d)
-<img width="1508" alt="截屏2024-11-22 下午5 32 18" src="https://github.com/user-attachments/assets/3d45616f-5523-4d5b-844b-918b2959767a">
-
+![tool](https://github.com/user-attachments/assets/7a0ba453-222f-4f44-99cd-4d88f05e2025)
 
 ## Overview: Color palette
 
