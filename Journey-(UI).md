@@ -199,7 +199,7 @@ We do not have these so far, but may have afterwards.
 
 ![loginsignup](https://github.com/user-attachments/assets/acc51804-5aef-4a24-aaf2-58bbeab0542f)
 
-### Start page
+### Start 
 
 ![Start](https://github.com/user-attachments/assets/6d1da729-15d0-4599-9b53-31e527cc06ab)
 ![LoginBox](https://github.com/user-attachments/assets/e4ff377b-b4cc-4762-9c69-f62f5190839c)
