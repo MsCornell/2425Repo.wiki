@@ -177,20 +177,17 @@ We used Figma and paper prototype as our primary design tools. Canva is used to 
 
 ## Overview: Color palette
 
-Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f1faee-a8dadc-457b9d-1d3557)
+[coolers](https://coolors.co/palette/e63946-f1faee-a8dadc-457b9d-1d3557)
 ![color palatte](https://github.com/user-attachments/assets/e737b711-f3dc-4805-9929-0d8e6f705b54)
 
 
 ## Overview: Assets
 
-Please include the fonts you want to use, the thickness of the lines, whether you have a CSS package in mind, etc. 
 ![Color Font](https://github.com/user-attachments/assets/9eea4a67-b516-4faa-a962-bd2c4e89deba)
 
 
 ## Overview: UI Component
 
-Show things like where the navigation is, where error messages appear, if things collapse or not. 
-We do not have these so far, but may have afterwards.
 ### Navigation Bar
 <img width="1508" alt="截屏2024-11-22 下午5 32 18" src="https://github.com/user-attachments/assets/3d45616f-5523-4d5b-844b-918b2959767a">
 
