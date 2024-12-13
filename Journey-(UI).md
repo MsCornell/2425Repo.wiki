@@ -174,6 +174,7 @@ flowchart LR
 We used Figma and paper prototype as our primary design tools. Canva is used to create unique icons and logos for our product.
 ![tool](https://github.com/user-attachments/assets/7a0ba453-222f-4f44-99cd-4d88f05e2025)
 
+
 ## Overview: Color palette
 
 Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f1faee-a8dadc-457b9d-1d3557)
@@ -183,8 +184,8 @@ Choose your colors thoughtfully at [coolers](https://coolors.co/palette/e63946-f
 ## Overview: Assets
 
 Please include the fonts you want to use, the thickness of the lines, whether you have a CSS package in mind, etc. 
+![Color Font](https://github.com/user-attachments/assets/9eea4a67-b516-4faa-a962-bd2c4e89deba)
 
-Font-family: 'Quicksand', sans-serif (https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@500&display=swap)
 
 ## Overview: UI Component
 
@@ -193,44 +194,49 @@ We do not have these so far, but may have afterwards.
 ### Navigation Bar
 <img width="1508" alt="截屏2024-11-22 下午5 32 18" src="https://github.com/user-attachments/assets/3d45616f-5523-4d5b-844b-918b2959767a">
 
-## Page: Starter
-<img width="311" alt="starter" src="https://github.com/user-attachments/assets/f01d3ea4-2f6c-4dc1-a346-0b588ef1f6be">
+
+## Page: Login & Sign up System
+
+![loginsignup](https://github.com/user-attachments/assets/acc51804-5aef-4a24-aaf2-58bbeab0542f)
+
+### Start page
+
+![Start](https://github.com/user-attachments/assets/6d1da729-15d0-4599-9b53-31e527cc06ab)
+![LoginBox](https://github.com/user-attachments/assets/e4ff377b-b4cc-4762-9c69-f62f5190839c)
+
+### Create an account
+
+![Signup](https://github.com/user-attachments/assets/5172f7f7-1ea5-4316-804d-314787c87d36)
+![Email](https://github.com/user-attachments/assets/cd9f964a-150e-4464-a08c-80dde3b2c16b)
+
+### User Login
+
+![Login](https://github.com/user-attachments/assets/1c66158a-e127-403a-9d12-fb50804ab638)
+
+### Reset Password
 
 
-## Page: Sign Up Account
+## Page: Home
+![home](https://github.com/user-attachments/assets/09deffb4-1be6-4069-a96c-d2af0132feb7)
 
-<img width="311" height = "570" alt="signup" src="https://github.com/user-attachments/assets/e14ca535-7eba-429f-a8e0-cfa00789fb0b">
-<img width="311" alt="sign up with email" src="https://github.com/user-attachments/assets/5ff28b49-7f0f-4753-8355-a3946dd66703">
-
-
-## Page: User Login
-
-<img width="311" height = "405" alt="lgin" src="https://github.com/user-attachments/assets/86cbfea3-ed37-43d6-afec-d3f4ac08b22f">
-<img width="311" alt="main" src="https://github.com/user-attachments/assets/287ace92-2d98-477c-9641-2864e30db9c5">
-
-## Page: Reset Password
-<img width="596" alt="resetpwd" src="https://github.com/user-attachments/assets/99374018-6afc-4c2d-8921-c14271aa4839">
-
-## Page: Main Page
-<img width="1509" alt="截屏2024-11-22 下午5 38 54" src="https://github.com/user-attachments/assets/1b4a7c35-2b4e-4c80-99f2-fc59862745db">
 
 ## Page: Start Game
+![game](https://github.com/user-attachments/assets/b53d4d0e-6024-4cae-90d3-ed775019018c)
 
-<img width="1512" alt="截屏2024-11-22 下午5 39 30" src="https://github.com/user-attachments/assets/ac6fa395-fd6a-4dbd-92e6-7b4218501e68">
 
 ## Page: Play Game
-
-<img width="1512" alt="截屏2024-11-22 下午5 40 18" src="https://github.com/user-attachments/assets/d87d8042-dff1-4944-9dbf-1c6a2a3c0338">
+![gameboard1](https://github.com/user-attachments/assets/dd79791a-a9a5-48b1-858e-84ecdf44b201)
+![gameboard2](https://github.com/user-attachments/assets/fa6e1bb1-93fd-48dc-9e96-490cd9ee32eb)
+![gameboard3](https://github.com/user-attachments/assets/6a48bc6c-3a57-4608-8c86-207bcb20be39)
 
 
 ## Page: Leaderboard
-<img width="1512" alt="截屏2024-11-22 下午5 41 23" src="https://github.com/user-attachments/assets/b86de37f-cc85-44fd-81f0-53dd9b8e000c">
-<img width="1510" alt="截屏2024-11-22 下午5 41 42" src="https://github.com/user-attachments/assets/6c01d06a-4032-4228-8e60-32634c5825fc">
-<img width="1512" alt="截屏2024-11-22 下午5 41 57" src="https://github.com/user-attachments/assets/f5abf612-dd76-495d-a38c-d852b07bc84f">
+![leaderboard](https://github.com/user-attachments/assets/0f439ce7-2d28-4aa2-a005-0b935181c5d6)
+
 
 ## Page: Profile
-<img width="1511" alt="截屏2024-11-22 下午5 43 52" src="https://github.com/user-attachments/assets/33981c9f-4961-4673-96d5-1ffe4e44378a">
-<img width="1512" alt="截屏2024-11-22 下午5 44 01" src="https://github.com/user-attachments/assets/b568dc02-fbee-4b20-96f9-86de89064c6d">
+![profile](https://github.com/user-attachments/assets/b240f026-9c3e-47ad-ab7d-fd567978980a)
+
 
 > Are there other pages you should include?
 
